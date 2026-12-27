@@ -34,7 +34,8 @@
     "beta": false,
     "notes": "Construeix una colònia rural catalana i ajuda els veïns a sobreviure.",
     "desc": "Construeix una colònia rural catalana i ajuda els veïns a sobreviure.",
-    "type": "Jocs"
+    "type": "Jocs",
+    "replaces": []
   },
   {
     "pkg": "cat.sobirania.estrategia",
@@ -51,7 +52,8 @@
     "beta": false,
     "notes": "[Windows x64 · ZIP](https://github.com/alsolanes/sobirania-releases/releases/download/v0.10.0/Sobirania-Windows.zip) · [Android · APK](https://github.com/alsolanes/sobirania-releases/releases/download/v0.10.0/Sobirania.apk)\n\n## Del PC al mòbil\n\n**Ja pots canviar de dispositiu a mitja partida.** Per provar-ho, juga una ronda d’El pols de la plaça al PC, deixa els equips amb les ordres triades i reprèn la mateixa ronda a Android. També funciona a l’inrevés.\n\n1. Obre **Núvol** a la portada o **Desa → Núvol**. A Windows pots prémer **Detecta al PC** si tens Nextcloud configurat.\n2. Connecta el mateix compte de Nextcloud o la mateixa carpeta WebDAV privada als dos dispositius. Revisa el recompte de partides i prem **Activa i sincronitza** a cada aparell.\n3. Espera **Al dia** i prem **Continua la partida** a l’altre dispositiu. Si la campanya ja era oberta, tria **Continua aquí** quan aparegui l’avís.\n\nLes tres últimes campanyes, les vuit ranures manuals i les últimes 24 fites de cada dispositiu se sincronitzen automàticament. Les arxivades i les còpies anteriors són locals. Si jugues sense connexió, el joc reintenta l’enviament. Si prens decisions diferents als dos aparells, podràs comparar les versions i arxivar l’alternativa.\n\nEl núvol és opcional. Necessites un compte propi en un servidor HTTPS compatible. El servidor que triïs pot llegir les partides, inclosos els noms i el diari. GitHub només intervé en la distribució del joc, les actualitzacions i la documentació.\n\n[Com connectar els dispositius i gestionar les còpies](https://github.com/alsolanes/sobirania-releases/blob/main/docs/0.10.0/GUIA.md#partides-al-núvol) · [Guia del joc](https://github.com/alsolanes/sobirania-releases/blob/main/docs/0.10.0/GUIA.md)\n\n### Instal·lació i actualitzacions\n\nA Windows, extreu el ZIP en una carpeta d’usuari amb permisos d’escriptura i obre Sobirania.exe. L’executable no té signatura Authenticode. A Android, instal·la l’APK i gira el dispositiu en horitzontal per jugar.\n\nDes de la 0.2.0, el joc consulta aquest canal en obrir-se i descarrega la nova versió. Comprova la signatura del manifest i el resum SHA-256. A Windows s’aplica en sortir. A Android cal confirmar la instal·lació. Ho pots desactivar a **Versió**. Pot consumir dades mòbils. Si tens la 0.1.1, actualitza manualment sense desinstal·lar l’aplicació. La 0.1 de depuració té les dades separades.\n\nLes partides locals es conserven. Abans d’actualitzar convé conservar una còpia. Obre les còpies amb la mateixa versió del joc o una de posterior compatible.\n\n## Dades i llicències\n\nArxiu del Parlament de Catalunya, 1980–2024. [Idescat · vots](https://www.idescat.cat/pub/?id=elepc&n=6011&geo=com) i [dades generals](https://www.idescat.cat/pub/?id=elepc&n=389&geo=prov). Els escenaris, els pactes, les reaccions dels personatges i els resultats de la partida són ficticis. La projecció pondera la implantació territorial a partir de 2024 i reparteix els escons per circumscripció. El mapa mostra els límits actuals.\n\nVisites urbanes amb dades © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). La base de dades derivada es pot descarregar a [Carrers de Sobirania · dades ODbL](https://github.com/alsolanes/sobirania-releases/releases/download/v0.10.0/Carrers-ODbL.zip), amb la llicència [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Cartografia adaptada de les [divisions administratives de l’ICGC](https://www.icgc.cat/ca/Geoinformacio-i-mapes/Dades-i-productes/Geoinformacio-cartografica/Divisions-administratives), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [Natural Earth](https://www.naturalearthdata.com/) i [Mapzen](https://registry.opendata.aws/terrain-tiles/). Llicències dins del joc i al ZIP.\n\nConsulta l’**Atles electoral** dins del joc o baixa les [taules i criteris de recompte](https://github.com/alsolanes/sobirania-releases/releases/download/v0.10.0/Atles-electoral.zip). Els vots territorials procedeixen de la [Junta Electoral Central](https://www.boe.es/buscar/doc.php?id=BOE-A-2023-18907), del [Govern d’Andorra](https://www.govern.ad/ca/w/les-eleccions-generals-donen-16-consellers-a-democrates-cc-aco-up-3-a-concordia-3-al-partit-socialdemocrata-progressistes-sdp-3-a-andorra-endavant-i-1-a-accio-1), del [Ministère de l’Intérieur](https://www.data.gouv.fr/datasets/donnees-des-elections-agregees) i del [Ministero dell’Interno](https://data.europa.eu/data/datasets/m_it-elezioni-politiche-2022?locale=it). Les [taules europees](https://results.elections.europa.eu/en/tools/download-datasheets/) són © European Union, 1979–2024 – Source: European Parliament. La sèrie mundial és una selecció de [V-Dem Country-Year v16](https://doi.org/10.23696/vdemds26), sota [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).\n\nL’arxiu de llengua inclou dades de l’EULP de l’Idescat i els organismes de política lingüística. [Catalunya](https://www.idescat.cat/pub/?id=eulp&n=3202), [estrats](https://www.idescat.cat/pub/?id=eulp&n=21431) i [u",
     "desc": "Sobirania · Joc d’estratègia política en català per a Windows i Android. Descàrregues i documentació.",
-    "type": "Jocs"
+    "type": "Jocs",
+    "replaces": []
   },
   {
     "pkg": "cat.sundayleague.hero.seasonqa",
@@ -88,7 +90,8 @@
     "beta": true,
     "notes": "Versió de prova per a Android. Consell i mapa adaptats a pantalles petites, regions separades i correccions en el torn de la màquina i el final de campanya. La partida no es desa en sortir.",
     "desc": "Pren decisions, administra territoris i guia el regne torn a torn.",
-    "type": "Jocs"
+    "type": "Jocs",
+    "replaces": []
   },
   {
     "pkg": "com.escacscatalans.escacs_catalans",
@@ -105,7 +108,8 @@
     "beta": true,
     "notes": "Versió de prova per a Android. Blanques a baix, historial de partides acabades i menú desplaçable. Protecció contra els canvis de partida mentre la màquina calcula.",
     "desc": "Juga als escacs en català des del mòbil.",
-    "type": "Jocs"
+    "type": "Jocs",
+    "replaces": []
   },
   {
     "pkg": "com.marea.marea",
@@ -122,7 +126,8 @@
     "beta": false,
     "notes": "Reprodueix la teva biblioteca de música de Navidrome amb Android i Android Auto.",
     "desc": "Reprodueix la teva biblioteca de música de Navidrome amb Android i Android Auto.",
-    "type": "Eines"
+    "type": "Eines",
+    "replaces": []
   },
   {
     "pkg": "com.riskgame.risk_narrative",
@@ -139,7 +144,8 @@
     "beta": true,
     "notes": "Versió de prova per a Android. Mapa ampliable, territoris seleccionables i torns corregits. Les partides desades a la preparació reprenen els reforços.",
     "desc": "Juga la variant narrativa de Riisk amb decisions estratègiques.",
-    "type": "Jocs"
+    "type": "Jocs",
+    "replaces": []
   },
   {
     "pkg": "com.riskgame.risk_working",
@@ -156,39 +162,40 @@
     "beta": true,
     "notes": "Versió de prova per a Android. Tres mides de mapa, quatre dificultats, zoom, estadístiques i millores. Capçalera adaptada als mòbils petits.",
     "desc": "Desplega les tropes i disputa el control del mapa.",
-    "type": "Jocs"
+    "type": "Jocs",
+    "replaces": []
   },
   {
     "pkg": "xyz.solanes.aparador",
-    "code": 6,
-    "v": "1.2.1",
+    "code": 7,
+    "v": "1.2.2",
     "cert": "f6e77dcb65202dbc934421f6deb6ff0ea79c158066c72ec4a5cea9cefc66603b",
     "name": "Aparador",
     "distribution": true,
     "repo": "aparador-releases",
-    "url": "https://github.com/alsolanes/aparador-releases/releases/download/v1.2.1/Aparador.apk",
-    "hash": "b3625dd793ec0ca596d35313430d8c6134d85a10c2cd06d467582586ee916b82",
-    "size": 1399617,
-    "date": "2026-12-27T15:11:47Z",
+    "url": "https://github.com/alsolanes/aparador-releases/releases/download/v1.2.2/Aparador.apk",
+    "hash": "c83ba4834677ea57a361d61da17ec4f4fe503072914b43bda5a9a0bc5c619065",
+    "size": 1403713,
+    "date": "2026-12-27T20:43:35Z",
     "beta": false,
-    "notes": "En entrar a Actualitzacions es comprova el catàleg directament a GitHub. Revisió en segon pla cada hora quan Android ho permet. Detecta el pas de depuració a distribució encara que el número de versió coincideixi. Inclou Bàsquet 1.2.1 i Regional 5.28.0.",
+    "notes": "Detecta les revisions de Bàsquet i Regional encara que conservin el número de versió. Compara l’empremta del fitxer instal·lat amb la de les publicacions i identifica cada revisió a les notificacions. Comprova les novetats en tornar a l’Aparador.",
     "desc": "Aparador · Botiga Android de jocs i eines en català",
     "type": "Eines"
   },
   {
     "pkg": "xyz.solanes.gregal.vents",
-    "code": 383,
-    "v": "2.1.77-vents",
+    "code": 385,
+    "v": "2.1.79-vents",
     "cert": "1d8afee44182e2190c99405052374aca9666b0170b29cad57f56a229e8fa6c6b",
     "name": "Gregal Vents",
     "distribution": true,
     "repo": "gregal",
-    "url": "https://github.com/alsolanes/gregal/releases/download/v2.1.77/Gregal-Vents-2.1.77.apk",
-    "hash": "76fb63c1d4c6984c5dd7911ef5d69d01624aa19ab25ec0bce561148bd4b955f0",
-    "size": 70497655,
-    "date": "2026-12-27T12:18:17Z",
+    "url": "https://github.com/alsolanes/gregal/releases/download/v2.1.79/Gregal-Vents-2.1.79.apk",
+    "hash": "e3c30b488fee8b1cddd14b964065e130d1dac6f984793136b5694b458a61427b",
+    "size": 70602651,
+    "date": "2026-12-27T18:04:48Z",
     "beta": false,
-    "notes": "## Vigilàncies actives i estudis a mida dels Vents\n\n- **Vigilàncies dels vents.** El perfil mostra quines opcions ja tens activades a Android i al web. Si tornes a activar una rutina en pausa, es reprèn amb les instruccions que hi havies desat.\n- **Fes-lo més expert.** A Android pots escriure un tema o triar una proposta de l’ofici. Pots seguir el progrés, tornar al perfil mentre el vent estudia i veure què ha après o per què no ha pogut acabar.\n- **Estudis més pràctics.** El vent revisa el que ja sap, compara fonts i prepara exemples. Els manuals conserven el format dels blocs de codi.\n\n## Downloads\n\n- **Gregal-Setup-2.1.77-x64.exe**: Windows installer with automatic updates.\n- **Gregal-Portable-2.1.77-x64.exe**: portable Windows app (no automatic updates).\n- **gregal-vents-version.json**: update manifest for the Gregal Vents Android app (its APKs are attached to the release that introduced them).\n- **SHA256SUMS.txt**: checksums of the Windows packages. Installer updates use the included latest.yml and blockmap.\n\nWindows packages are unsigned: if SmartScreen stops the installer, choose More info → Run anyway.\n",
+    "notes": "## Codi acaba abans\n\n- **Codi acaba abans.** Ja no demana una crítica del seu propi pla abans de començar, i la tria de tecnologia només es fa en projectes que encara no tenen codi. En deu proves amb un model local, el temps mitjà ha baixat de 638 a 431 segons. Quan demanes tu un pla, la crítica es manté.\n- **Targetes iguals a tot el mòbil.** Notes, Automatitzacions, Activitat, Desat i Feina fan servir les mateixes targetes que la resta de pantalles, en clar i en fosc.\n- **La portada dels Vents en finestres mitjanes** manté els botons del missatge en una sola fila mentre hi càpiguen.\n\n## Downloads\n\n- **Gregal-Setup-2.1.79-x64.exe**: Windows installer with automatic updates.\n- **Gregal-Portable-2.1.79-x64.exe**: portable Windows app (no automatic updates).\n- **gregal-vents-version.json**: update manifest for the Gregal Vents Android app (its APKs are attached to the release that introduced them).\n- **SHA256SUMS.txt**: checksums of the Windows packages. Installer updates use the included latest.yml and blockmap.\n\nWindows packages are unsigned: if SmartScreen stops the installer, choose More info → Run anyway.\n",
     "desc": "Repository for the Gregal coding agent.",
     "type": "Eines"
   }
