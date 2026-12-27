@@ -180,7 +180,8 @@
     "beta": false,
     "notes": "Detecta les revisions de Bàsquet i Regional encara que conservin el número de versió. Compara l’empremta del fitxer instal·lat amb la de les publicacions i identifica cada revisió a les notificacions. Comprova les novetats en tornar a l’Aparador.",
     "desc": "Aparador · Botiga Android de jocs i eines en català",
-    "type": "Eines"
+    "type": "Eines",
+    "replaces": []
   },
   {
     "pkg": "xyz.solanes.gregal.vents",
@@ -197,6 +198,7 @@
     "beta": false,
     "notes": "## Codi acaba abans\n\n- **Codi acaba abans.** Ja no demana una crítica del seu propi pla abans de començar, i la tria de tecnologia només es fa en projectes que encara no tenen codi. En deu proves amb un model local, el temps mitjà ha baixat de 638 a 431 segons. Quan demanes tu un pla, la crítica es manté.\n- **Targetes iguals a tot el mòbil.** Notes, Automatitzacions, Activitat, Desat i Feina fan servir les mateixes targetes que la resta de pantalles, en clar i en fosc.\n- **La portada dels Vents en finestres mitjanes** manté els botons del missatge en una sola fila mentre hi càpiguen.\n\n## Downloads\n\n- **Gregal-Setup-2.1.79-x64.exe**: Windows installer with automatic updates.\n- **Gregal-Portable-2.1.79-x64.exe**: portable Windows app (no automatic updates).\n- **gregal-vents-version.json**: update manifest for the Gregal Vents Android app (its APKs are attached to the release that introduced them).\n- **SHA256SUMS.txt**: checksums of the Windows packages. Installer updates use the included latest.yml and blockmap.\n\nWindows packages are unsigned: if SmartScreen stops the installer, choose More info → Run anyway.\n",
     "desc": "Repository for the Gregal coding agent.",
-    "type": "Eines"
+    "type": "Eines",
+    "replaces": []
   }
 ]
