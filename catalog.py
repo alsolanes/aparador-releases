@@ -1,6 +1,15 @@
 import hashlib, json, os, re, subprocess, tempfile
 from pathlib import Path
 
+NAMES = {
+    "com.marea.marea": "Marea",
+    "cat.elpoble.joc": "El Poble",
+    "com.alsol.cronica_dels_regnes": "Crònica dels Regnes",
+    "com.escacscatalans.escacs_catalans": "Escacs Catalans",
+    "com.riskgame.risk_working": "Riisk",
+    "com.riskgame.risk_narrative": "Riisk Narratiu"
+}
+
 QUERY = """query($after:String){
  user(login:"alsolanes"){
   repositories(first:40,after:$after,privacy:PUBLIC,ownerAffiliations:OWNER){
@@ -26,6 +35,7 @@ def repositories():
 
 def inspect(path):
     badging=run(str(SDK/("aapt.exe" if os.name=="nt" else "aapt")),"dump","badging",str(path))
+    if "application-debuggable" in badging: return None
     certs=run("java","-jar",str(SDK/"lib/apksigner.jar"),"verify","--print-certs",str(path))
     cert,=re.findall(r"Signer #\d+ certificate SHA-256 digest: ([a-f0-9]{64})",certs)
     pkg,code,v=re.search(r"package: name='([^']+)' versionCode='(\d+)' versionName='([^']+)'",badging).groups()
@@ -62,7 +72,13 @@ def generate():
                         with path.open("rb") as stream:
                             if hashlib.file_digest(stream,"sha256").hexdigest()!=digest[7:]: raise ValueError(name)
                         a=inspect(path)
+                if a is None:
+                    print("::warning::Omitted debug build in "+name)
+                    for key,value in previous.items():
+                        if value["repo"]==name: found.setdefault(key,value)
+                    continue
                 pkg=a["pkg"]
+                a["name"]=NAMES.get(pkg,a["name"])
                 prior=previous.get(pkg)
                 if prior and (prior["cert"]!=a["cert"] or prior["repo"]!=name or prior["code"]>a["code"]):
                     print("::warning::Review signature, source or version of "+name)
