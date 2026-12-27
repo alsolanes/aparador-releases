@@ -1,0 +1,36 @@
+name: Catàleg Android
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17,47 * * * *'
+  release:
+    types: [published]
+permissions:
+  contents: write
+concurrency:
+  group: catalog
+  cancel-in-progress: false
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - run: |
+          test -f "$ANDROID_HOME/build-tools/35.0.0/lib/apksigner.jar" || sdkmanager 'build-tools;35.0.0'
+          python3 catalog.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: |
+          git diff --quiet -- catalog.json && exit 0
+          git config user.name "Aparador"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog.json
+          git commit -m "Actualitza el catàleg Android"
+          gh auth setup-git
+          git push origin HEAD:main
+        env:
+          GH_TOKEN: ${{ github.token }}
