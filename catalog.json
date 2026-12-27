@@ -48,6 +48,22 @@
     "type": "Jocs"
   },
   {
+    "pkg": "xyz.solanes.aparador",
+    "code": 3,
+    "v": "1.1.1",
+    "cert": "f6e77dcb65202dbc934421f6deb6ff0ea79c158066c72ec4a5cea9cefc66603b",
+    "name": "Aparador",
+    "repo": "aparador-releases",
+    "url": "https://github.com/alsolanes/aparador-releases/releases/download/v1.1.1/Aparador.apk",
+    "hash": "ec19026077ae8c5281dc6fe756e3e4f7ac07de73cc585f2bfc4ea3d5b6b23448",
+    "size": 275622,
+    "date": "2026-12-27T10:46:36Z",
+    "beta": false,
+    "notes": "Catàleg automàtic de jocs i eines, avisos de noves versions i actualitzacions de la mateixa botiga. Android 9 o posterior. Obre Aparador i permet els avisos per rebre notificacions.",
+    "desc": "Aparador · Botiga Android de jocs i eines en català",
+    "type": "Eines"
+  },
+  {
     "pkg": "xyz.solanes.gregal.vents",
     "code": 381,
     "v": "2.1.75-vents",
