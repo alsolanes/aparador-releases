@@ -86,6 +86,10 @@ def generate():
                     continue
                 if pkg in found: continue
                 notes=json.loads(run("gh","api","repos/alsolanes/"+name+"/releases/tags/"+release["tagName"]))["body"] or ""
+                # Keep the identities of verified releases superseded without a versionCode bump.
+                if prior and prior.get("distribution") and prior["code"] == a["code"]:
+                    replaced = [prior["hash"], *prior.get("replaces", [])]
+                    a["replaces"] = list(dict.fromkeys(h for h in replaced if h != digest[7:]))[:32]
                 a.update(distribution=True,repo=name,url=url,hash=digest[7:],size=f["size"],date=release["publishedAt"],
                          beta=release["isPrerelease"],notes=notes[:5000],desc=repo["description"] or "",
                          type="Jocs" if pkg in {"cat.basquet.diumenge.prova","cat.sundayleague.hero.seasonqa","cat.sobirania.estrategia"} or topics & {"joc","game","games","jocs"} else "Eines")
