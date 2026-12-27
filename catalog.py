@@ -51,7 +51,7 @@ def generate():
         topics={t["topic"]["name"] for t in repo["repositoryTopics"]["nodes"]}
         if repo["isFork"] or repo["isArchived"] or "aparador-ignore" in topics: continue
         name=repo["name"]
-        for release in repo["releases"]["nodes"]:
+        for release in sorted(repo["releases"]["nodes"],key=lambda r:r["publishedAt"] or "",reverse=True):
             if release["isDraft"] or not release["publishedAt"]: continue
             files=[f for f in release["releaseAssets"]["nodes"] if f["name"].lower().endswith(".apk")]
             if not files: continue
@@ -62,7 +62,7 @@ def generate():
                 digest=f["digest"] or ""
                 if not url.startswith("https://github.com/alsolanes/"+name+"/releases/download/") or not re.fullmatch("sha256:[a-f0-9]{64}",digest):
                     raise ValueError("Invalid asset "+name)
-                cached=next((x for x in old if x["hash"]==digest[7:] and x["repo"]==name),None)
+                cached=next((x for x in old if x.get("distribution") is True and x["hash"]==digest[7:] and x["repo"]==name),None)
                 if cached:
                     a=cached.copy()
                 else:
@@ -75,18 +75,18 @@ def generate():
                 if a is None:
                     print("::warning::Omitted debug build in "+name)
                     for key,value in previous.items():
-                        if value["repo"]==name: found.setdefault(key,value)
+                        if value.get("distribution") is True and value["repo"]==name: found.setdefault(key,value)
                     continue
                 pkg=a["pkg"]
                 a["name"]=NAMES.get(pkg,a["name"])
                 prior=previous.get(pkg)
                 if prior and (prior["cert"]!=a["cert"] or prior["repo"]!=name or prior["code"]>a["code"]):
                     print("::warning::Review signature, source or version of "+name)
-                    found[pkg]=prior
+                    if prior.get("distribution") is True: found[pkg]=prior
                     continue
                 if pkg in found: continue
                 notes=json.loads(run("gh","api","repos/alsolanes/"+name+"/releases/tags/"+release["tagName"]))["body"] or ""
-                a.update(repo=name,url=url,hash=digest[7:],size=f["size"],date=release["publishedAt"],
+                a.update(distribution=True,repo=name,url=url,hash=digest[7:],size=f["size"],date=release["publishedAt"],
                          beta=release["isPrerelease"],notes=notes[:5000],desc=repo["description"] or "",
                          type="Jocs" if pkg in {"cat.basquet.diumenge.prova","cat.sundayleague.hero.seasonqa","cat.sobirania.estrategia"} or topics & {"joc","game","games","jocs"} else "Eines")
                 found[pkg]=a
