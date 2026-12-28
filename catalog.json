@@ -1,21 +1,20 @@
 [
   {
     "pkg": "cat.basquet.diumenge.prova",
-    "code": 10,
-    "v": "1.4.0",
+    "code": 11,
+    "v": "1.4.1",
     "cert": "1d8afee44182e2190c99405052374aca9666b0170b29cad57f56a229e8fa6c6b",
     "name": "Llegendes de Bàsquet",
     "distribution": true,
     "repo": "llegendes-de-basquet-releases",
-    "url": "https://github.com/alsolanes/llegendes-de-basquet-releases/releases/download/v1.4.0-b93a4d7aec7e/basquet.apk",
-    "hash": "b93a4d7aec7e3a1a1a3d9d33ecfe094afdafde094aee7582a5cc5546ded23ee7",
-    "size": 181286476,
-    "date": "2026-12-28T15:30:10Z",
+    "url": "https://github.com/alsolanes/llegendes-de-basquet-releases/releases/download/v1.4.1-0877a3f9af18/basquet.apk",
+    "hash": "0877a3f9af1824d0e5db6ea7168479272b2c661e2c3a0b1b51a910a0e2b831e8",
+    "size": 181287552,
+    "date": "2026-12-28T16:53:10Z",
     "beta": false,
-    "notes": "Tira en diagonal per escollir el costat de l’entrada o del tir enrere. A Dribla, llisca de costat per girar o allarga el gest per passar la pilota entre les cames. Els indicadors mostren el gest i la direcció abans de deixar anar el dit.\n\nBaixa **basquet.apk** des del mòbil i obre’l. Si ja tens una versió anterior, instal·la’l a sobre: no cal desinstal·lar res. Conviu amb Llegendes de Regional.\n\nLes versions següents es busquen soles en obrir el joc o a Opcions → Actualitzacions.\n\nWindows x64 · Extreu el ZIP en una carpeta nova i executa LlegendesDeBasquet.exe. Cal WebView2.\n\nSHA-256 Android · b93a4d7aec7e3a1a1a3d9d33ecfe094afdafde094aee7582a5cc5546ded23ee7\nSHA-256 Windows · 924fcb045a07707cbe9a84cd467d1a2b1da1ab7622818c56ba620e133a1049e4",
+    "notes": "Bàsquet 1.4.1 · Millores de les actualitzacions automàtiques. Tria el costat dels tirs en diagonal i allarga el gest de Dribla per passar la pilota entre les cames.\n\nBaixa **basquet.apk** des del mòbil i obre’l. Si ja tens una versió anterior, instal·la’l a sobre: no cal desinstal·lar res. Conviu amb Llegendes de Regional.\n\nLes versions següents es busquen soles en obrir el joc o a Opcions → Actualitzacions.\n\nWindows x64 · Extreu el ZIP en una carpeta nova i executa LlegendesDeBasquet.exe. Cal WebView2.\n\nSHA-256 Android · 0877a3f9af1824d0e5db6ea7168479272b2c661e2c3a0b1b51a910a0e2b831e8\nSHA-256 Windows · 87c3e37e9a604106038f9c7c4369d29914db1cac554ab92a9c899547ec57086d",
     "desc": "Versions de prova per a Android de Llegendes de Bàsquet. Descarrega basquet.apk des de Releases.",
-    "type": "Jocs",
-    "replaces": []
+    "type": "Jocs"
   },
   {
     "pkg": "cat.elpoble.joc",
@@ -68,7 +67,8 @@
     "beta": false,
     "notes": "Futbol 5.30.1 · Actualització dels controls. Xuts rasos i vaselines en diagonal, bicicletes i indicadors de regat.\n\nInstal·la llegendes.apk a Android. Conserva la instal·lació anterior si té la mateixa signatura.\nLes versions següents es poden buscar a Opcions → Actualitzacions.\n\nWindows x64 · Extreu el ZIP en una carpeta nova i executa Llegendes.exe. Cal WebView2.\n\nSHA-256 Android · dc4ceebd084c2bf3243a29550b1a377f1a9dfd385aa25c28814d5be3c3662adf\nSHA-256 Windows · 2208718943492260826254b1bf569d1571437534778d0ce36df3543f6f5be6f9",
     "desc": "Versions de prova per a Android de Llegendes de Regional. Descarrega llegendes.apk des de Releases.",
-    "type": "Jocs"
+    "type": "Jocs",
+    "replaces": []
   },
   {
     "pkg": "com.alsol.cronica_dels_regnes",
@@ -193,6 +193,7 @@
     "beta": false,
     "notes": "## Gregal Sans Cala al web i a Android\n\n- **Gregal Sans Cala al web i a Android.** Els menús, les converses i els formularis fan servir els mateixos quatre pesos que a l’escriptori. El codi i les fórmules mantenen la lletra monoespaiada.\n\n## Downloads\n\n- **Gregal-Setup-2.1.90-x64.exe**: Windows installer with automatic updates.\n- **Gregal-Portable-2.1.90-x64.exe**: portable Windows app (no automatic updates).\n- **gregal-vents-version.json**: update manifest for the Gregal Vents Android app (its APKs are attached to the release that introduced them).\n- **SHA256SUMS.txt**: checksums of the Windows packages. Installer updates use the included latest.yml and blockmap.\n\nWindows packages are unsigned: if SmartScreen stops the installer, choose More info → Run anyway.\n",
     "desc": "Repository for the Gregal coding agent.",
-    "type": "Eines"
+    "type": "Eines",
+    "replaces": []
   }
 ]
