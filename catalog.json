@@ -14,7 +14,8 @@
     "beta": false,
     "notes": "Tira en diagonal per escollir el costat de l’entrada o del tir enrere. A Dribla, llisca de costat per girar o allarga el gest per passar la pilota entre les cames. Els indicadors mostren el gest i la direcció abans de deixar anar el dit.\n\nBaixa **basquet.apk** des del mòbil i obre’l. Si ja tens una versió anterior, instal·la’l a sobre: no cal desinstal·lar res. Conviu amb Llegendes de Regional.\n\nLes versions següents es busquen soles en obrir el joc o a Opcions → Actualitzacions.\n\nWindows x64 · Extreu el ZIP en una carpeta nova i executa LlegendesDeBasquet.exe. Cal WebView2.\n\nSHA-256 Android · b93a4d7aec7e3a1a1a3d9d33ecfe094afdafde094aee7582a5cc5546ded23ee7\nSHA-256 Windows · 924fcb045a07707cbe9a84cd467d1a2b1da1ab7622818c56ba620e133a1049e4",
     "desc": "Versions de prova per a Android de Llegendes de Bàsquet. Descarrega basquet.apk des de Releases.",
-    "type": "Jocs"
+    "type": "Jocs",
+    "replaces": []
   },
   {
     "pkg": "cat.elpoble.joc",
@@ -54,21 +55,20 @@
   },
   {
     "pkg": "cat.sundayleague.hero.seasonqa",
-    "code": 81,
-    "v": "5.30.0",
+    "code": 82,
+    "v": "5.30.1",
     "cert": "1d8afee44182e2190c99405052374aca9666b0170b29cad57f56a229e8fa6c6b",
     "name": "Llegendes de Regional",
     "distribution": true,
     "repo": "llegendes-de-regional-releases",
-    "url": "https://github.com/alsolanes/llegendes-de-regional-releases/releases/download/v5.30.0-1ce15ddd88b9/llegendes.apk",
-    "hash": "1ce15ddd88b9085303a1c529f3672b00b66c6b859a14d70ae7ce54fd6a430a0b",
-    "size": 198979356,
-    "date": "2026-12-28T15:29:21Z",
+    "url": "https://github.com/alsolanes/llegendes-de-regional-releases/releases/download/v5.30.1-dc4ceebd084c/llegendes.apk",
+    "hash": "dc4ceebd084c2bf3243a29550b1a377f1a9dfd385aa25c28814d5be3c3662adf",
+    "size": 198979348,
+    "date": "2026-12-28T16:52:04Z",
     "beta": false,
-    "notes": "Controls de futbol · Dirigeix els xuts rasos i les vaselines en diagonal. Allarga el gest lateral a Espai per fer una bicicleta amb jugadors tècnics. El botó indica quan pots tornar a regatar.\n\nInstal·la llegendes.apk a Android. Conserva la instal·lació anterior si té la mateixa signatura.\nLes versions següents es poden buscar a Opcions → Actualitzacions.\n\nWindows x64 · Extreu el ZIP en una carpeta nova i executa Llegendes.exe. Cal WebView2.\n\nSHA-256 Android · 1ce15ddd88b9085303a1c529f3672b00b66c6b859a14d70ae7ce54fd6a430a0b\nSHA-256 Windows · 1ae137dfdf0a297aa34dd77a483c93dedf10d8d565cb42e8cfdd1f99fc36ae4f",
+    "notes": "Futbol 5.30.1 · Actualització dels controls. Xuts rasos i vaselines en diagonal, bicicletes i indicadors de regat.\n\nInstal·la llegendes.apk a Android. Conserva la instal·lació anterior si té la mateixa signatura.\nLes versions següents es poden buscar a Opcions → Actualitzacions.\n\nWindows x64 · Extreu el ZIP en una carpeta nova i executa Llegendes.exe. Cal WebView2.\n\nSHA-256 Android · dc4ceebd084c2bf3243a29550b1a377f1a9dfd385aa25c28814d5be3c3662adf\nSHA-256 Windows · 2208718943492260826254b1bf569d1571437534778d0ce36df3543f6f5be6f9",
     "desc": "Versions de prova per a Android de Llegendes de Regional. Descarrega llegendes.apk des de Releases.",
-    "type": "Jocs",
-    "replaces": []
+    "type": "Jocs"
   },
   {
     "pkg": "com.alsol.cronica_dels_regnes",
@@ -180,20 +180,19 @@
   },
   {
     "pkg": "xyz.solanes.gregal.vents",
-    "code": 395,
-    "v": "2.1.89-vents",
+    "code": 396,
+    "v": "2.1.90-vents",
     "cert": "1d8afee44182e2190c99405052374aca9666b0170b29cad57f56a229e8fa6c6b",
     "name": "Gregal Vents",
     "distribution": true,
     "repo": "gregal",
-    "url": "https://github.com/alsolanes/gregal/releases/download/v2.1.89/Gregal-Vents-2.1.89.apk",
-    "hash": "c8f03d33b0ad08af9bac9d97087d8bec3db1621602ec610d3b13c61202294aa4",
-    "size": 71192891,
-    "date": "2026-12-28T15:28:30Z",
+    "url": "https://github.com/alsolanes/gregal/releases/download/v2.1.90/Gregal-Vents-2.1.90.apk",
+    "hash": "e5356af52354b56c155c155d4b2adf12a815f26069670e879c1b85f6b358abbf",
+    "size": 71265091,
+    "date": "2026-12-28T16:18:03Z",
     "beta": false,
-    "notes": "## Gregal Sans Cala a l’escriptori\n\n- **Gregal Sans Cala a l’escriptori.** Codi, Vents, els menús i les finestres auxiliars estrenen una lletra pròpia amb quatre pesos i accents ajustats per a la lectura en pantalla. El codi conserva la lletra monoespaiada i es respecten les preferències de tipografia.\n\n## Downloads\n\n- **Gregal-Setup-2.1.89-x64.exe**: Windows installer with automatic updates.\n- **Gregal-Portable-2.1.89-x64.exe**: portable Windows app (no automatic updates).\n- **gregal-vents-version.json**: update manifest for the Gregal Vents Android app (its APKs are attached to the release that introduced them).\n- **SHA256SUMS.txt**: checksums of the Windows packages. Installer updates use the included latest.yml and blockmap.\n\nWindows packages are unsigned: if SmartScreen stops the installer, choose More info → Run anyway.\n",
+    "notes": "## Gregal Sans Cala al web i a Android\n\n- **Gregal Sans Cala al web i a Android.** Els menús, les converses i els formularis fan servir els mateixos quatre pesos que a l’escriptori. El codi i les fórmules mantenen la lletra monoespaiada.\n\n## Downloads\n\n- **Gregal-Setup-2.1.90-x64.exe**: Windows installer with automatic updates.\n- **Gregal-Portable-2.1.90-x64.exe**: portable Windows app (no automatic updates).\n- **gregal-vents-version.json**: update manifest for the Gregal Vents Android app (its APKs are attached to the release that introduced them).\n- **SHA256SUMS.txt**: checksums of the Windows packages. Installer updates use the included latest.yml and blockmap.\n\nWindows packages are unsigned: if SmartScreen stops the installer, choose More info → Run anyway.\n",
     "desc": "Repository for the Gregal coding agent.",
-    "type": "Eines",
-    "replaces": []
+    "type": "Eines"
   }
 ]
