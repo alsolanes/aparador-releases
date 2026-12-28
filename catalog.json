@@ -167,21 +167,20 @@
   },
   {
     "pkg": "xyz.solanes.aparador",
-    "code": 8,
-    "v": "1.3.0",
+    "code": 9,
+    "v": "1.3.1",
     "cert": "f6e77dcb65202dbc934421f6deb6ff0ea79c158066c72ec4a5cea9cefc66603b",
     "name": "Aparador",
     "distribution": true,
     "repo": "aparador-releases",
-    "url": "https://github.com/alsolanes/aparador-releases/releases/download/v1.3.0/Aparador.apk",
-    "hash": "6e7d088a0be6651570edce10f41d4f30fe4bf290bee04f3c71716c8bfc76644a",
-    "size": 1403713,
-    "date": "2026-12-27T22:19:18Z",
+    "url": "https://github.com/alsolanes/aparador-releases/releases/download/v1.3.1/Aparador.apk",
+    "hash": "4e655cb2394383ae2e80d1a0c704f0d5639cb20fe1a844c07da1bbe47a9e9e91",
+    "size": 1407809,
+    "date": "2026-12-28T05:45:08Z",
     "beta": false,
-    "notes": "Mode fosc al catàleg, les fitxes, la cerca i les actualitzacions. Toca la lluna o el sol de la capçalera per triar Sistema, Clar o Fosc. L’Aparador recorda la tria.",
+    "notes": "Comprova directament les versions de Gregal Vents quan obres l’Aparador i en segon pla. L’avís ja pot arribar abans que s’actualitzi el catàleg. Es mantenen les comprovacions del paquet, la signatura i l’empremta de l’APK.",
     "desc": "Aparador · Botiga Android de jocs i eines en català",
-    "type": "Eines",
-    "replaces": []
+    "type": "Eines"
   },
   {
     "pkg": "xyz.solanes.gregal.vents",
@@ -198,6 +197,7 @@
     "beta": false,
     "notes": "## Menys permisos i menús més clars\n\n- **Menys permisos en netejar.** Gregal ja pot esborrar els fitxers temporals que ell mateix acaba de crear sense demanar permís. En canvi, ara sí que revisa les ordres que esborren en acabar (`trap`), que se li escapaven.\n- **Respostes finals senceres.** Quan el loop fa continuar una feina a mitges, la resposta final torna a explicar-ho tot i no només l'últim pas. Els avisos interns del loop ja no surten a les converses exportades.\n- **Canvis, només els del projecte.** Si el projecte és una subcarpeta d'un repositori, el panell Canvis ja no barreja els de la resta del repositori, i Obre i Descarta van al fitxer correcte. El missatge de commit suggerit també es basa només en aquests canvis.\n- **Bibliotecari dels vents, més clar.** Les notes, els esborranys i els suggeriments de skills tenen espai i jerarquia, les dates van en una sola línia i ja no surten identificadors interns. Un diàleg obert sobre un altre ja no enfosqueix tota la pantalla. Al mòbil, cada nota té la seva targeta.\n- **Codi, menús més clars.** El menú de raonament diu quin nivell s'aplica ara i ja no queda enganxat a la vora, i el selector de model no deixa un gran buit quan no n'hi ha cap de disponible.\n- **Memòria del projecte** explica com s'omple quan encara és buida.\n\n## Downloads\n\n- **Gregal-Setup-2.1.82-x64.exe**: Windows installer with automatic updates.\n- **Gregal-Portable-2.1.82-x64.exe**: portable Windows app (no automatic updates).\n- **gregal-vents-version.json**: update manifest for the Gregal Vents Android app (its APKs are attached to the release that introduced them).\n- **SHA256SUMS.txt**: checksums of the Windows packages. Installer updates use the included latest.yml and blockmap.\n\nWindows packages are unsigned: if SmartScreen stops the installer, choose More info → Run anyway.\n",
     "desc": "Repository for the Gregal coding agent.",
-    "type": "Eines"
+    "type": "Eines",
+    "replaces": []
   }
 ]
