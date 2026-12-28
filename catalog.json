@@ -1,21 +1,20 @@
 [
   {
     "pkg": "cat.basquet.diumenge.prova",
-    "code": 9,
+    "code": 10,
     "v": "1.4.0",
     "cert": "1d8afee44182e2190c99405052374aca9666b0170b29cad57f56a229e8fa6c6b",
     "name": "Llegendes de Bàsquet",
     "distribution": true,
     "repo": "llegendes-de-basquet-releases",
-    "url": "https://github.com/alsolanes/llegendes-de-basquet-releases/releases/download/v1.4.0-d3a5f2e1cd5b/basquet.apk",
-    "hash": "d3a5f2e1cd5b476855883c6f527655f472d1247f935dc100f42fbf21cea5f4ba",
-    "size": 181286228,
-    "date": "2026-12-28T11:23:37Z",
+    "url": "https://github.com/alsolanes/llegendes-de-basquet-releases/releases/download/v1.4.0-b93a4d7aec7e/basquet.apk",
+    "hash": "b93a4d7aec7e3a1a1a3d9d33ecfe094afdafde094aee7582a5cc5546ded23ee7",
+    "size": 181286476,
+    "date": "2026-12-28T15:30:10Z",
     "beta": false,
-    "notes": "Carrera viva. Entra a Despatx → Món viu, organitza gires i promet minuts als jugadors. Les decisions afecten el vestidor i la caixa. Juga amb un sol jugador o amb tot l’equip i revisa els tirs a la pausa. En defensa, Tapa o Salta a dalt, Roba a baix i Canvia al lateral.\n\nBaixa **basquet.apk** des del mòbil i obre’l. Si ja tens una versió anterior, instal·la’l a sobre: no cal desinstal·lar res. Conviu amb Llegendes de Regional.\n\nLes versions següents es busquen soles en obrir el joc o a Opcions → Actualitzacions.\n\nWindows x64 · Extreu el ZIP en una carpeta nova i executa LlegendesDeBasquet.exe. Cal WebView2.\n\nSHA-256 Android · d3a5f2e1cd5b476855883c6f527655f472d1247f935dc100f42fbf21cea5f4ba\nSHA-256 Windows · 51ea1659e6948b63c844c0bbfba91c469e023bf1907b5e830ec073e06dcce090",
+    "notes": "Tira en diagonal per escollir el costat de l’entrada o del tir enrere. A Dribla, llisca de costat per girar o allarga el gest per passar la pilota entre les cames. Els indicadors mostren el gest i la direcció abans de deixar anar el dit.\n\nBaixa **basquet.apk** des del mòbil i obre’l. Si ja tens una versió anterior, instal·la’l a sobre: no cal desinstal·lar res. Conviu amb Llegendes de Regional.\n\nLes versions següents es busquen soles en obrir el joc o a Opcions → Actualitzacions.\n\nWindows x64 · Extreu el ZIP en una carpeta nova i executa LlegendesDeBasquet.exe. Cal WebView2.\n\nSHA-256 Android · b93a4d7aec7e3a1a1a3d9d33ecfe094afdafde094aee7582a5cc5546ded23ee7\nSHA-256 Windows · 924fcb045a07707cbe9a84cd467d1a2b1da1ab7622818c56ba620e133a1049e4",
     "desc": "Versions de prova per a Android de Llegendes de Bàsquet. Descarrega basquet.apk des de Releases.",
-    "type": "Jocs",
-    "replaces": []
+    "type": "Jocs"
   },
   {
     "pkg": "cat.elpoble.joc",
@@ -68,7 +67,8 @@
     "beta": false,
     "notes": "Controls de futbol · Dirigeix els xuts rasos i les vaselines en diagonal. Allarga el gest lateral a Espai per fer una bicicleta amb jugadors tècnics. El botó indica quan pots tornar a regatar.\n\nInstal·la llegendes.apk a Android. Conserva la instal·lació anterior si té la mateixa signatura.\nLes versions següents es poden buscar a Opcions → Actualitzacions.\n\nWindows x64 · Extreu el ZIP en una carpeta nova i executa Llegendes.exe. Cal WebView2.\n\nSHA-256 Android · 1ce15ddd88b9085303a1c529f3672b00b66c6b859a14d70ae7ce54fd6a430a0b\nSHA-256 Windows · 1ae137dfdf0a297aa34dd77a483c93dedf10d8d565cb42e8cfdd1f99fc36ae4f",
     "desc": "Versions de prova per a Android de Llegendes de Regional. Descarrega llegendes.apk des de Releases.",
-    "type": "Jocs"
+    "type": "Jocs",
+    "replaces": []
   },
   {
     "pkg": "com.alsol.cronica_dels_regnes",
@@ -193,6 +193,7 @@
     "beta": false,
     "notes": "## Gregal Sans Cala a l’escriptori\n\n- **Gregal Sans Cala a l’escriptori.** Codi, Vents, els menús i les finestres auxiliars estrenen una lletra pròpia amb quatre pesos i accents ajustats per a la lectura en pantalla. El codi conserva la lletra monoespaiada i es respecten les preferències de tipografia.\n\n## Downloads\n\n- **Gregal-Setup-2.1.89-x64.exe**: Windows installer with automatic updates.\n- **Gregal-Portable-2.1.89-x64.exe**: portable Windows app (no automatic updates).\n- **gregal-vents-version.json**: update manifest for the Gregal Vents Android app (its APKs are attached to the release that introduced them).\n- **SHA256SUMS.txt**: checksums of the Windows packages. Installer updates use the included latest.yml and blockmap.\n\nWindows packages are unsigned: if SmartScreen stops the installer, choose More info → Run anyway.\n",
     "desc": "Repository for the Gregal coding agent.",
-    "type": "Eines"
+    "type": "Eines",
+    "replaces": []
   }
 ]
