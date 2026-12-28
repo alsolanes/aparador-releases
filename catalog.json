@@ -1,23 +1,20 @@
 [
   {
     "pkg": "cat.basquet.diumenge.prova",
-    "code": 4,
-    "v": "1.2.1",
+    "code": 9,
+    "v": "1.4.0",
     "cert": "1d8afee44182e2190c99405052374aca9666b0170b29cad57f56a229e8fa6c6b",
     "name": "Llegendes de Bàsquet",
     "distribution": true,
     "repo": "llegendes-de-basquet-releases",
-    "url": "https://github.com/alsolanes/llegendes-de-basquet-releases/releases/download/v1.2.1-3ec93ffade43/basquet.apk",
-    "hash": "3ec93ffade431803b68eba90ef634a3783323a693874455c8441cfac34c0b1e3",
-    "size": 181140642,
-    "date": "2026-12-27T15:43:19Z",
+    "url": "https://github.com/alsolanes/llegendes-de-basquet-releases/releases/download/v1.4.0-d3a5f2e1cd5b/basquet.apk",
+    "hash": "d3a5f2e1cd5b476855883c6f527655f472d1247f935dc100f42fbf21cea5f4ba",
+    "size": 181286228,
+    "date": "2026-12-28T11:23:37Z",
     "beta": false,
-    "notes": "Tria Triangle o Clàssics sota «Partit ràpid» o canvia els controls a la pausa. Les carreres noves inclouen l’ACB i l’Eurolliga 2026-27. Consulta les 15 habilitats a Fitxatges → Mundial → Professionals. Estimacions del joc a partir de dades de l’ACB i plantilles de Marcus a Roster Vault.\n\nBaixa **basquet.apk** des del mòbil i obre’l. Si ja tens una versió anterior, instal·la’l a sobre: no cal desinstal·lar res. Conviu amb Llegendes de Regional.\n\nLes versions següents es busquen soles en obrir el joc o a Opcions → Actualitzacions.\n\nSHA-256 · 3ec93ffade431803b68eba90ef634a3783323a693874455c8441cfac34c0b1e3",
+    "notes": "Carrera viva. Entra a Despatx → Món viu, organitza gires i promet minuts als jugadors. Les decisions afecten el vestidor i la caixa. Juga amb un sol jugador o amb tot l’equip i revisa els tirs a la pausa. En defensa, Tapa o Salta a dalt, Roba a baix i Canvia al lateral.\n\nBaixa **basquet.apk** des del mòbil i obre’l. Si ja tens una versió anterior, instal·la’l a sobre: no cal desinstal·lar res. Conviu amb Llegendes de Regional.\n\nLes versions següents es busquen soles en obrir el joc o a Opcions → Actualitzacions.\n\nWindows x64 · Extreu el ZIP en una carpeta nova i executa LlegendesDeBasquet.exe. Cal WebView2.\n\nSHA-256 Android · d3a5f2e1cd5b476855883c6f527655f472d1247f935dc100f42fbf21cea5f4ba\nSHA-256 Windows · 51ea1659e6948b63c844c0bbfba91c469e023bf1907b5e830ec073e06dcce090",
     "desc": "Versions de prova per a Android de Llegendes de Bàsquet. Descarrega basquet.apk des de Releases.",
-    "type": "Jocs",
-    "replaces": [
-      "31de2f93d26f9f302835b82bbac1c5c6ed92f9568487778ea22e4fb6ecbed771"
-    ]
+    "type": "Jocs"
   },
   {
     "pkg": "cat.elpoble.joc",
@@ -39,40 +36,37 @@
   },
   {
     "pkg": "cat.sobirania.estrategia",
-    "code": 1200,
-    "v": "0.12.0",
+    "code": 1300,
+    "v": "0.13.0",
     "cert": "2d75172c7cc5552ff06ed588a6f630d71ecac37757a80297f3932d14a4345b53",
     "name": "Sobirania",
     "distribution": true,
     "repo": "sobirania-releases",
-    "url": "https://github.com/alsolanes/sobirania-releases/releases/download/v0.12.0/Sobirania.apk",
-    "hash": "070575944c1ffe009392c046bf9194fff08943b42106cc139657d8c7f3ed122f",
-    "size": 127422288,
-    "date": "2026-12-28T08:32:50Z",
+    "url": "https://github.com/alsolanes/sobirania-releases/releases/download/v0.13.0/Sobirania.apk",
+    "hash": "5f4cdc4e7dbfd83ab26c0ba1dfdfcfb4dce0422b30bb17024453f354e7ba5e76",
+    "size": 127632892,
+    "date": "2026-12-28T10:22:24Z",
     "beta": false,
-    "notes": "[Windows x64 · ZIP](https://github.com/alsolanes/sobirania-releases/releases/download/v0.12.0/Sobirania-Windows.zip) · [Android · APK](https://github.com/alsolanes/sobirania-releases/releases/download/v0.12.0/Sobirania.apk)\n\n## Pactes de mitjanit\n\n**Cinc crèdits. Sis dies. Seixanta-vuit vots.** Un partit petit et truca per oferir-te la presidència. Pots comprar temps, exigir una firma pública o segellar un acord en secret. I si el soci que et dona la majoria es fa enrere quan ja has gastat l’últim contacte?\n\nEntra a **Nova partida → Repte · Pactes de mitjanit**. Pots començar de seguida o crear el teu propi partit. Toca les bancades de l’hemicicle per negociar amb els grups. Després de la votació pots continuar la legislatura al govern o a l’oposició.\n\n| Vull… | On començo |\n|---|---|\n| Jugar amb els rivals | **Passadissos** o **D**. Negocia ofertes amb termini, descobreix aliances i afronta filtracions, investigacions i crisis internes. A **Hemicicle** o **H**, busca els vots per governar. |\n| Guanyar una plaça | **De la plaça al Parlament**. Quan hi arribi el camió rival, toca’l o prem **A**. Tens tres torns i vuit punts d’energia. El vestuari i els dossiers et poden donar la victòria. També pots compartir cartell. |\n| Recórrer el país | **Vista** o **M**. Inclina la càmera, acosta’t als pobles, segueix els trens i passa a la vista nocturna. Pots consultar el relleu, el mapa polític i els topònims. |\n| Bastir una xarxa | **Territori** o **R**. Explora, competeix per les concessions, construeix sis tipus de centres i investiga. Pots assolir quatre fites per la via cultural, el comerç, l’espai i l’expansió territorial. |\n| Disputar les comarques | **Territori → Consells** o **K**. Sis rondes i dos rivals per guanyar divuit consells. Mou els delegats, revela els vots amb un dossier o demana a un soci que es retiri. |\n| Dirigir una guerra | **La república → Forces → Combat 3D**. Assaja un atac, tria un pla per als fronts i coordina les arribades. Una guerra llarga et pot costar la majoria. Revisa els vuit últims combats des de **Fronts**. |\n| Saltar-me els límits | A **Sense límits** comences amb 9.999 crèdits, totes sis recerques, exèrcit i flota. A **Bogeries → Carta blanca** pots canviar de règim, traslladar fronteres o concedir-te poders. |\n\nLes portaveus i els portaveus, els pactes, les traïcions, els escàndols i les decisions dels rivals són **ficció política**. L’arxiu d’eleccions identifica les dades històriques per separat.\n\n[Com sobreviure als sis dies](https://github.com/alsolanes/sobirania-releases/blob/main/docs/0.12.0/GUIA.md#pactes-de-mitjanit) · [Guia del territori](https://github.com/alsolanes/sobirania-releases/blob/main/docs/0.12.0/GUIA.md#territori) · [Combat en 3D](https://github.com/alsolanes/sobirania-releases/blob/main/docs/0.12.0/GUIA.md#combat-en-3d) · [Proposta de futur](https://github.com/alsolanes/sobirania-releases/blob/main/docs/0.12.0/DISSENY.md)\n\nInstal·la la 0.12.0 a tots dos dispositius per reprendre la negociació, el cara a cara, les obres o una guerra a mig fer. El núvol és opcional i necessita un compte de Nextcloud o una carpeta WebDAV amb HTTPS. En local pots jugar sense connexió.\n\n[Guia il·lustrada del joc](https://github.com/alsolanes/sobirania-releases/blob/main/docs/0.12.0/GUIA.md) · [Configura el núvol](https://github.com/alsolanes/sobirania-releases/blob/main/docs/0.12.0/GUIA.md#partides-al-núvol) · [Controls](https://github.com/alsolanes/sobirania-releases/blob/main/docs/0.12.0/GUIA.md#controls)\n\n### Instal·lació i actualitzacions\n\nA Windows, extreu el ZIP en una carpeta d’usuari amb permisos d’escriptura i obre Sobirania.exe. L’executable no té signatura Authenticode. A Android, instal·la l’APK i gira el dispositiu en horitzontal per jugar.\n\nDes de la 0.2.0, el joc consulta aquest canal en obrir-se i descarrega la nova versió. Comprova la signatura del manifest i el resum SHA-256. A Windows s’aplica en sortir. A Android cal confirmar la instal·lació. Ho pots desactivar a **Versió**. Pot consumir dades mòbils. Si tens la 0.1.1, actualitza manualment sense desinstal·lar l’aplicació. La 0.1 de depuració té les dades separades.\n\nLes partides locals es conserven. Abans d’actualitzar convé conservar una còpia. Obre les còpies amb la mateixa versió del joc o una de posterior compatible.\n\n## Dades i llicències\n\nArxiu del Parlament de Catalunya, 1980–2024. [Idescat · vots](https://www.idescat.cat/pub/?id=elepc&n=6011&geo=com) i [dades generals](https://www.idescat.cat/pub/?id=elepc&n=389&geo=prov). Els escenaris, els pactes, les reaccions dels personatges i els resultats de la partida són ficticis. La projecció pondera la implantació territorial a partir de 2024 i reparteix els escons per circumscripció. El mapa mostra els límits actuals.\n\nVisites urbanes i elements de la xarxa territorial amb dades © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). La base de dades derivada es pot descarregar a [Carrers de Sobirania · dades ODbL](https://github.com",
+    "notes": "[Windows x64 · ZIP](https://github.com/alsolanes/sobirania-releases/releases/download/v0.13.0/Sobirania-Windows.zip) · [Android · APK](https://github.com/alsolanes/sobirania-releases/releases/download/v0.13.0/Sobirania.apk)\n\n## L’últim tren de la vall\n\n**Sis trens, set crèdits i una promesa que sortirà als diaris.** Presideixes la comissió del ferrocarril des de l’oposició. Ripoll reclama places per als viatgers, Puigcerdà necessita obres i algú et vol pagar per reservar vagons de mercaderies. Pots salvar la línia, guanyar una moció de censura i evitar una guerra amb França?\n\nEntra a **Nova partida → L’últim tren de la vall → Juga ara**. Tria el primer pacte, carrega els vagons i segueix el tren sobre el mapa. La guerra és opcional. Quan acabis, continua amb el mateix partit i les conseqüències de les teves decisions.\n\n![El tren en 3D a l’andana de la vall](https://github.com/alsolanes/sobirania-releases/blob/main/docs/0.13.0/linia-portada.png)\n\n### Ja governes?\n\nToca el **càrrec a la barra superior** o prem **Q**. «Sondeig» indica una previsió. Si ets candidat, encara et cal guanyar la investidura.\n\n- **Per governar ara** obre **Menú → Càrrec i mode**. Tria **Recupera la presidència** o **Passa a Sense límits** i després **Desa una fita i governa**. Pots tornar enrere a **Partides → Fites**.\n- **Per recuperar el saldo** en una partida de Sense límits, toca **saldo daurat → Reposa fins a 9.999 cr.** Les eleccions anticipades en aquest mode ja mantenen una dotació mínima de 9.999 crèdits.\n- **Per començar directament al govern**, tria **Nova partida → Sense límits → Comença al govern**.\n\n### Els rivals també juguen\n\nA **De la plaça al Parlament** pots triar entre campanya **Competida** i **Clàssica**. A la competida, entra a **Rivals** o prem **E**. Cada setmana tens una resposta. Investiga el pla d’un partit, disputa-li la comarca, fes una promesa o negocia una treva. Incomplir un compromís pot acabar en un ultimàtum d’un soci.\n\n![Plans setmanals dels rivals al tauler de 43 comarques](https://github.com/alsolanes/sobirania-releases/blob/main/docs/0.13.0/disputa-tauler.png)\n\nA **Taller → Persona** hi tens la galeria de retrats. Els portaveus, el gabinet i els presentadors conserven la seva identitat d’una escena a l’altra. Quan personalitzes el teu retrat pots mantenir el nom o adoptar el del personatge.\n\n[Guia del tren](https://github.com/alsolanes/sobirania-releases/blob/main/docs/0.13.0/GUIA.md#lúltim-tren-de-la-vall) · [Càrrec i mode](https://github.com/alsolanes/sobirania-releases/blob/main/docs/0.13.0/GUIA.md#càrrec-i-mode) · [Guia dels rivals](https://github.com/alsolanes/sobirania-releases/blob/main/docs/0.13.0/GUIA.md#la-campanya-competida) · [Propostes de futur](https://github.com/alsolanes/sobirania-releases/blob/main/docs/0.13.0/DISSENY.md)\n\nA Windows pots ajustar la sincronització vertical des d’**Opcions**. En pantalles de més de 90 Hz, el joc prioritza la fluïdesa a la primera arrencada.\n\nLes portaveus i els portaveus, els pactes, les traïcions, els escàndols i les decisions dels rivals són **ficció política**. L’arxiu d’eleccions identifica les dades històriques per separat.\n\nInstal·la la 0.13.0 a tots dos dispositius per reprendre la negociació, el cara a cara, les obres o una guerra a mig fer. El núvol és opcional i necessita un compte de Nextcloud o una carpeta WebDAV amb HTTPS. En local pots jugar sense connexió.\n\n[Guia il·lustrada del joc](https://github.com/alsolanes/sobirania-releases/blob/main/docs/0.13.0/GUIA.md) · [Configura el núvol](https://github.com/alsolanes/sobirania-releases/blob/main/docs/0.13.0/GUIA.md#partides-al-núvol) · [Controls](https://github.com/alsolanes/sobirania-releases/blob/main/docs/0.13.0/GUIA.md#controls)\n\n### Instal·lació i actualitzacions\n\nA Windows, extreu el ZIP en una carpeta d’usuari amb permisos d’escriptura i obre Sobirania.exe. L’executable no té signatura Authenticode. A Android, instal·la l’APK i gira el dispositiu en horitzontal per jugar.\n\nDes de la 0.2.0, el joc consulta aquest canal en obrir-se i descarrega la nova versió. Comprova la signatura del manifest i el resum SHA-256. A Windows s’aplica en sortir. A Android cal confirmar la instal·lació. Ho pots desactivar a **Versió**. Pot consumir dades mòbils. Si tens la 0.1.1, actualitza manualment sense desinstal·lar l’aplicació. La 0.1 de depuració té les dades separades.\n\nLes partides locals es conserven. Abans d’actualitzar convé conservar una còpia. Obre les còpies amb la mateixa versió del joc o una de posterior compatible.\n\n## Dades i llicències\n\nArxiu del Parlament de Catalunya, 1980–2024. [Idescat · vots](https://www.idescat.cat/pub/?id=elepc&n=6011&geo=com) i [dades generals](https://www.idescat.cat/pub/?id=elepc&n=389&geo=prov). Els escenaris, els pactes, les reaccions dels personatges i els resultats de la partida són ficticis. La projecció pondera la implantació territorial a partir de 2024 i reparteix els escons per circumscripció. El mapa mostra els límits actuals.\n\nVisites urbanes i",
     "desc": "Sobirania · Joc d’estratègia política en català per a Windows i Android. Descàrregues i documentació.",
     "type": "Jocs"
   },
   {
     "pkg": "cat.sundayleague.hero.seasonqa",
-    "code": 73,
-    "v": "5.28.0",
+    "code": 79,
+    "v": "5.30.0",
     "cert": "1d8afee44182e2190c99405052374aca9666b0170b29cad57f56a229e8fa6c6b",
     "name": "Llegendes de Regional",
     "distribution": true,
     "repo": "llegendes-de-regional-releases",
-    "url": "https://github.com/alsolanes/llegendes-de-regional-releases/releases/download/v5.28.0-d9a7c7848006/llegendes.apk",
-    "hash": "d9a7c7848006fe285c2325343b0cf388eb9b8b83dd57df0245c11b36c6bd7588",
-    "size": 198837358,
-    "date": "2026-12-27T15:43:31Z",
+    "url": "https://github.com/alsolanes/llegendes-de-regional-releases/releases/download/v5.30.0-317f08e19dbe/llegendes.apk",
+    "hash": "317f08e19dbee933de0c4a8190808e4191b21a78c198e098713d2f5ee4ec6d8c",
+    "size": 198978232,
+    "date": "2026-12-28T11:23:13Z",
     "beta": false,
-    "notes": "Android · Tria Triangle o Clàssics sota «Partit ràpid» o a la pausa. El joc recorda la tria. Windows conserva la versió anterior.\n\nInstal·la llegendes.apk a Android. Conserva la instal·lació anterior si té la mateixa signatura.\nLes versions següents es poden buscar a Opcions → Actualitzacions.\n\nWindows x64 · Extreu el ZIP en una carpeta nova i executa Llegendes.exe. Cal WebView2.\n\nSHA-256 Android · d9a7c7848006fe285c2325343b0cf388eb9b8b83dd57df0245c11b36c6bd7588\nSHA-256 Windows · c0cbcf35eeb782cfb2717ea3997f3a213db889858906a659f913a66216b2587d",
+    "notes": "Carrera viva. Fes fitxatges, promet minuts i juga partits dels rivals des de Món viu. Controla el porter en futbol 11, canvia de càmera i revisa les repeticions i els mapes de calor.\n\nInstal·la llegendes.apk a Android. Conserva la instal·lació anterior si té la mateixa signatura.\nLes versions següents es poden buscar a Opcions → Actualitzacions.\n\nWindows x64 · Extreu el ZIP en una carpeta nova i executa Llegendes.exe. Cal WebView2.\n\nSHA-256 Android · 317f08e19dbee933de0c4a8190808e4191b21a78c198e098713d2f5ee4ec6d8c\nSHA-256 Windows · 3a9832dcbaaa2dc73ea797785e18c6314b3fa17643dba816fb16b797087b50a9",
     "desc": "Versions de prova per a Android de Llegendes de Regional. Descarrega llegendes.apk des de Releases.",
-    "type": "Jocs",
-    "replaces": [
-      "058282de86c27dce1f0a292e621ecd5ec2bba59c9c5ec2fb849a46cb29595e24"
-    ]
+    "type": "Jocs"
   },
   {
     "pkg": "com.alsol.cronica_dels_regnes",
@@ -197,6 +191,7 @@
     "beta": false,
     "notes": "## Perfils i automatitzacions més nets\n\n- **Android, perfil del vent més net.** L'ofici va en una sola targeta i els botons porten el color del vent; els diàlegs dels projectes diuen què fan.\n- **Escriptori, Automatitzacions més neta.** Els botons segueixen el mateix estil que la resta de Feina i cada rutina mostra només l'acció principal fins que hi passes per sobre.\n- **Escriptori, errors llegibles.** Quan una acció dels vents falla, es veu el motiu i no el text tècnic de la resposta.\n\n## Downloads\n\n- **Gregal-Setup-2.1.85-x64.exe**: Windows installer with automatic updates.\n- **Gregal-Portable-2.1.85-x64.exe**: portable Windows app (no automatic updates).\n- **gregal-vents-version.json**: update manifest for the Gregal Vents Android app (its APKs are attached to the release that introduced them).\n- **SHA256SUMS.txt**: checksums of the Windows packages. Installer updates use the included latest.yml and blockmap.\n\nWindows packages are unsigned: if SmartScreen stops the installer, choose More info → Run anyway.\n",
     "desc": "Repository for the Gregal coding agent.",
-    "type": "Eines"
+    "type": "Eines",
+    "replaces": []
   }
 ]
