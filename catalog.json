@@ -55,21 +55,20 @@
   },
   {
     "pkg": "cat.sundayleague.hero.seasonqa",
-    "code": 79,
+    "code": 80,
     "v": "5.30.0",
     "cert": "1d8afee44182e2190c99405052374aca9666b0170b29cad57f56a229e8fa6c6b",
     "name": "Llegendes de Regional",
     "distribution": true,
     "repo": "llegendes-de-regional-releases",
-    "url": "https://github.com/alsolanes/llegendes-de-regional-releases/releases/download/v5.30.0-317f08e19dbe/llegendes.apk",
-    "hash": "317f08e19dbee933de0c4a8190808e4191b21a78c198e098713d2f5ee4ec6d8c",
-    "size": 198978232,
-    "date": "2026-12-28T11:23:13Z",
+    "url": "https://github.com/alsolanes/llegendes-de-regional-releases/releases/download/v5.30.0-bb4f7a181da1/llegendes.apk",
+    "hash": "bb4f7a181da162ab1defdde23be975acfb7657abcf43e6758364a7cdd9e8120a",
+    "size": 198978928,
+    "date": "2026-12-28T11:33:01Z",
     "beta": false,
-    "notes": "Carrera viva. Fes fitxatges, promet minuts i juga partits dels rivals des de Món viu. Controla el porter en futbol 11, canvia de càmera i revisa les repeticions i els mapes de calor.\n\nInstal·la llegendes.apk a Android. Conserva la instal·lació anterior si té la mateixa signatura.\nLes versions següents es poden buscar a Opcions → Actualitzacions.\n\nWindows x64 · Extreu el ZIP en una carpeta nova i executa Llegendes.exe. Cal WebView2.\n\nSHA-256 Android · 317f08e19dbee933de0c4a8190808e4191b21a78c198e098713d2f5ee4ec6d8c\nSHA-256 Windows · 3a9832dcbaaa2dc73ea797785e18c6314b3fa17643dba816fb16b797087b50a9",
+    "notes": "Android 80 · Carrera viva i millora de les actualitzacions. El joc comprova el codi de versió encara que hagis reinstal·lat una versió antiga. A Windows es manté la 5.30.0.\n\nInstal·la llegendes.apk a Android. Conserva la instal·lació anterior si té la mateixa signatura.\nLes versions següents es poden buscar a Opcions → Actualitzacions.\n\nWindows x64 · Extreu el ZIP en una carpeta nova i executa Llegendes.exe. Cal WebView2.\n\nSHA-256 Android · bb4f7a181da162ab1defdde23be975acfb7657abcf43e6758364a7cdd9e8120a\nSHA-256 Windows · 3a9832dcbaaa2dc73ea797785e18c6314b3fa17643dba816fb16b797087b50a9",
     "desc": "Versions de prova per a Android de Llegendes de Regional. Descarrega llegendes.apk des de Releases.",
-    "type": "Jocs",
-    "replaces": []
+    "type": "Jocs"
   },
   {
     "pkg": "com.alsol.cronica_dels_regnes",
