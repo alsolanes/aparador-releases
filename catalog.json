@@ -1,21 +1,20 @@
 [
   {
     "pkg": "cat.basquet.diumenge.prova",
-    "code": 11,
-    "v": "1.4.1",
+    "code": 12,
+    "v": "1.4.2",
     "cert": "1d8afee44182e2190c99405052374aca9666b0170b29cad57f56a229e8fa6c6b",
     "name": "Llegendes de Bàsquet",
     "distribution": true,
     "repo": "llegendes-de-basquet-releases",
-    "url": "https://github.com/alsolanes/llegendes-de-basquet-releases/releases/download/v1.4.1-0877a3f9af18/basquet.apk",
-    "hash": "0877a3f9af1824d0e5db6ea7168479272b2c661e2c3a0b1b51a910a0e2b831e8",
-    "size": 181287552,
-    "date": "2026-12-28T16:53:10Z",
+    "url": "https://github.com/alsolanes/llegendes-de-basquet-releases/releases/download/v1.4.2-46620354a933/basquet.apk",
+    "hash": "46620354a933a788567b59283565ebe4f9598e7c7cc360ece446b8ee1d175d55",
+    "size": 181292320,
+    "date": "2026-12-29T08:36:10Z",
     "beta": false,
-    "notes": "Bàsquet 1.4.1 · Millores de les actualitzacions automàtiques. Tria el costat dels tirs en diagonal i allarga el gest de Dribla per passar la pilota entre les cames.\n\nBaixa **basquet.apk** des del mòbil i obre’l. Si ja tens una versió anterior, instal·la’l a sobre: no cal desinstal·lar res. Conviu amb Llegendes de Regional.\n\nLes versions següents es busquen soles en obrir el joc o a Opcions → Actualitzacions.\n\nWindows x64 · Extreu el ZIP en una carpeta nova i executa LlegendesDeBasquet.exe. Cal WebView2.\n\nSHA-256 Android · 0877a3f9af1824d0e5db6ea7168479272b2c661e2c3a0b1b51a910a0e2b831e8\nSHA-256 Windows · 87c3e37e9a604106038f9c7c4369d29914db1cac554ab92a9c899547ec57086d",
+    "notes": "Bàsquet 1.4.2 · Menú amb dreceres i tasques pendents. Cerca ajustos directament. Dribla pel costat lliure i aprofita el tir ràpid.\n\nBaixa **basquet.apk** des del mòbil i obre’l. Si ja tens una versió anterior, instal·la’l a sobre: no cal desinstal·lar res. Conviu amb Llegendes de Regional.\n\nLes versions següents es busquen soles en obrir el joc o a Opcions → Actualitzacions.\n\nWindows x64 · Extreu el ZIP en una carpeta nova i executa LlegendesDeBasquet.exe. Cal WebView2.\n\nSHA-256 Android · 46620354a933a788567b59283565ebe4f9598e7c7cc360ece446b8ee1d175d55\nSHA-256 Windows · f56b7fadd5c1e4b1c19d7389352e6f1ec1ea9f41285bedc780fc4a6e245d3dbc",
     "desc": "Versions de prova per a Android de Llegendes de Bàsquet. Descarrega basquet.apk des de Releases.",
-    "type": "Jocs",
-    "replaces": []
+    "type": "Jocs"
   },
   {
     "pkg": "cat.elpoble.joc",
@@ -194,6 +193,7 @@
     "beta": false,
     "notes": "## Bibliotecari i avatars de Vents\n\n- El Bibliotecari compara notes de diferents revisions i pot conservar la versió més completa encara que sigui més breu. Els duplicats arxivats es poden recuperar durant 30 dies.\n- Els avatars de la capçalera del xat es mostren sense anells ni insígnies superposades. Als grups es veuen fins a tres retrats de costat.\n\n## Downloads\n\n- **Gregal-Setup-2.1.94-x64.exe**: Windows installer with automatic updates.\n- **Gregal-Portable-2.1.94-x64.exe**: portable Windows app (no automatic updates).\n- **gregal-vents-version.json**: update manifest for the Gregal Vents Android app (its APKs are attached to the release that introduced them).\n- **SHA256SUMS.txt**: checksums of the Windows packages. Installer updates use the included latest.yml and blockmap.\n\nWindows packages are unsigned: if SmartScreen stops the installer, choose More info → Run anyway.\n",
     "desc": "Repository for the Gregal coding agent.",
-    "type": "Eines"
+    "type": "Eines",
+    "replaces": []
   }
 ]
