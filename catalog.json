@@ -68,7 +68,8 @@
     "beta": false,
     "notes": "Futbol 5.30.2 · Menú amb dreceres i tasques pendents. Cerca ajustos directament. Regata pel costat lliure i aprofita el tir ràpid.\n\nInstal·la llegendes.apk a Android. Conserva la instal·lació anterior si té la mateixa signatura.\nLes versions següents es poden buscar a Opcions → Actualitzacions.\n\nWindows x64 · Extreu el ZIP en una carpeta nova i executa Llegendes.exe. Cal WebView2.\n\nSHA-256 Android · 4dc17d2b86f86435cea1ba52b3b57437b8641bbf724269a71a0371f79a7de627\nSHA-256 Windows · dbc2fc7ed20b555096fbecab8336f6b3884763dc6ce549da24e5d69641423344",
     "desc": "Versions de prova per a Android de Llegendes de Regional. Descarrega llegendes.apk des de Releases.",
-    "type": "Jocs"
+    "type": "Jocs",
+    "replaces": []
   },
   {
     "pkg": "com.alsol.cronica_dels_regnes",
@@ -180,20 +181,19 @@
   },
   {
     "pkg": "xyz.solanes.gregal.vents",
-    "code": 400,
-    "v": "2.1.94-vents",
+    "code": 401,
+    "v": "2.1.95-vents",
     "cert": "1d8afee44182e2190c99405052374aca9666b0170b29cad57f56a229e8fa6c6b",
     "name": "Gregal Vents",
     "distribution": true,
     "repo": "gregal",
-    "url": "https://github.com/alsolanes/gregal/releases/download/v2.1.94/Gregal-Vents-2.1.94.apk",
-    "hash": "94291b2a7d5b3b64e3ecc8ed9693127905cdcb8c869cbe1c134996847dad3a50",
-    "size": 71308159,
-    "date": "2026-12-29T01:18:39Z",
+    "url": "https://github.com/alsolanes/gregal/releases/download/v2.1.95/Gregal-Vents-2.1.95.apk",
+    "hash": "fad31cb709a44ebb04a35dd24613a765cea495c6b6822822dd75a7ad681bd52e",
+    "size": 71313875,
+    "date": "2026-12-29T09:19:59Z",
     "beta": false,
-    "notes": "## Bibliotecari i avatars de Vents\n\n- El Bibliotecari compara notes de diferents revisions i pot conservar la versió més completa encara que sigui més breu. Els duplicats arxivats es poden recuperar durant 30 dies.\n- Els avatars de la capçalera del xat es mostren sense anells ni insígnies superposades. Als grups es veuen fins a tres retrats de costat.\n\n## Downloads\n\n- **Gregal-Setup-2.1.94-x64.exe**: Windows installer with automatic updates.\n- **Gregal-Portable-2.1.94-x64.exe**: portable Windows app (no automatic updates).\n- **gregal-vents-version.json**: update manifest for the Gregal Vents Android app (its APKs are attached to the release that introduced them).\n- **SHA256SUMS.txt**: checksums of the Windows packages. Installer updates use the included latest.yml and blockmap.\n\nWindows packages are unsigned: if SmartScreen stops the installer, choose More info → Run anyway.\n",
+    "notes": "## Nou xat de Gregal Vents per a Android\n\n- Gregal Vents per a Android estrena una capçalera centrada amb el rol del vent i un camp d’escriptura flotant amb selector de model. Els missatges s’esvaeixen sota els controls durant el desplaçament.\n- El tema fosc combina verd petroli i menta. Les icones del fil indiquen què fa el vent sense anells giratoris ni partícules sobre l’avatar.\n\n## Downloads\n\n- **Gregal-Setup-2.1.95-x64.exe**: Windows installer with automatic updates.\n- **Gregal-Portable-2.1.95-x64.exe**: portable Windows app (no automatic updates).\n- **gregal-vents-version.json**: update manifest for the Gregal Vents Android app (its APKs are attached to the release that introduced them).\n- **SHA256SUMS.txt**: checksums of the Windows packages. Installer updates use the included latest.yml and blockmap.\n\nWindows packages are unsigned: if SmartScreen stops the installer, choose More info → Run anyway.\n",
     "desc": "Repository for the Gregal coding agent.",
-    "type": "Eines",
-    "replaces": []
+    "type": "Eines"
   }
 ]
