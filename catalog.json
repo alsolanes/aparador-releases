@@ -1,21 +1,20 @@
 [
   {
     "pkg": "cat.basquet.diumenge.prova",
-    "code": 13,
-    "v": "1.5.0",
+    "code": 14,
+    "v": "1.5.1",
     "cert": "1d8afee44182e2190c99405052374aca9666b0170b29cad57f56a229e8fa6c6b",
     "name": "Llegendes de Bàsquet",
     "distribution": true,
     "repo": "llegendes-de-basquet-releases",
-    "url": "https://github.com/alsolanes/llegendes-de-basquet-releases/releases/download/v1.5.0-c254dc4ac43e/basquet.apk",
-    "hash": "c254dc4ac43ea51f37ff9ba388930bc0fd02ea867ecae416b8cb9c0b89c111e4",
-    "size": 181294280,
-    "date": "2026-12-29T13:47:44Z",
+    "url": "https://github.com/alsolanes/llegendes-de-basquet-releases/releases/download/v1.5.1-5d9852652dad/basquet.apk",
+    "hash": "5d9852652dad82defa321163c7c8c55fd0d1575276efe4fbdaf04b4c586acf3e",
+    "size": 181296300,
+    "date": "2026-12-29T14:02:06Z",
     "beta": false,
-    "notes": "Bàsquet 1.5.0 · Passeig 3D més ràpid. Prova el repte de cinc tirs al carrer i supera el teu rècord a cada poble.\n\nBaixa **basquet.apk** des del mòbil i obre’l. Si ja tens una versió anterior, instal·la’l a sobre: no cal desinstal·lar res. Conviu amb Llegendes de Regional.\n\nLes versions següents es busquen soles en obrir el joc o a Opcions → Actualitzacions.\n\nWindows x64 · Extreu el ZIP en una carpeta nova i executa LlegendesDeBasquet.exe. Cal WebView2.\n\nSHA-256 Android · c254dc4ac43ea51f37ff9ba388930bc0fd02ea867ecae416b8cb9c0b89c111e4\nSHA-256 Windows · 8740b46f4e754d2b783f12447614ce0529da344099cc83d5bde5d9afb1267b06",
+    "notes": "Bàsquet 1.5.1 · Més varietat entre propietàries i propietaris. 186 noms i 284 cognoms. Les herències conserven un cognom familiar.\n\nBaixa **basquet.apk** des del mòbil i obre’l. Si ja tens una versió anterior, instal·la’l a sobre: no cal desinstal·lar res. Conviu amb Llegendes de Regional.\n\nLes versions següents es busquen soles en obrir el joc o a Opcions → Actualitzacions.\n\nWindows x64 · Extreu el ZIP en una carpeta nova i executa LlegendesDeBasquet.exe. Cal WebView2.\n\nSHA-256 Android · 5d9852652dad82defa321163c7c8c55fd0d1575276efe4fbdaf04b4c586acf3e\nSHA-256 Windows · 817d931cf061c45c933cbde27b0769735a69e245c27523600eaa5ccc2d0cfca2",
     "desc": "Versions de prova per a Android de Llegendes de Bàsquet. Descarrega basquet.apk des de Releases.",
-    "type": "Jocs",
-    "replaces": []
+    "type": "Jocs"
   },
   {
     "pkg": "cat.elpoble.joc",
@@ -68,7 +67,8 @@
     "beta": false,
     "notes": "Futbol 5.31.0 · Passeig 3D més ràpid. Prova el repte de cinc xuts al carrer i supera el teu rècord a cada poble.\n\nInstal·la llegendes.apk a Android. Conserva la instal·lació anterior si té la mateixa signatura.\nLes versions següents es poden buscar a Opcions → Actualitzacions.\n\nWindows x64 · Extreu el ZIP en una carpeta nova i executa Llegendes.exe. Cal WebView2.\n\nSHA-256 Android · 2cc3ec753d4eb2c97d4537b43ed20c1009b96692663306ab77613d8599926153\nSHA-256 Windows · 5773aa1ac18dad4fd5bfa10cad9d6edf922dd96332c664417f9c29dcdc7c0711",
     "desc": "Versions de prova per a Android de Llegendes de Regional. Descarrega llegendes.apk des de Releases.",
-    "type": "Jocs"
+    "type": "Jocs",
+    "replaces": []
   },
   {
     "pkg": "com.alsol.cronica_dels_regnes",
