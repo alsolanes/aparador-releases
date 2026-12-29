@@ -37,21 +37,20 @@
   },
   {
     "pkg": "cat.sobirania.estrategia",
-    "code": 1300,
-    "v": "0.13.0",
+    "code": 1400,
+    "v": "0.14.0",
     "cert": "2d75172c7cc5552ff06ed588a6f630d71ecac37757a80297f3932d14a4345b53",
     "name": "Sobirania",
     "distribution": true,
     "repo": "sobirania-releases",
-    "url": "https://github.com/alsolanes/sobirania-releases/releases/download/v0.13.0/Sobirania.apk",
-    "hash": "5f4cdc4e7dbfd83ab26c0ba1dfdfcfb4dce0422b30bb17024453f354e7ba5e76",
-    "size": 127632892,
-    "date": "2026-12-28T10:22:24Z",
+    "url": "https://github.com/alsolanes/sobirania-releases/releases/download/v0.14.0/Sobirania.apk",
+    "hash": "e28c124b17215981c577849d366c6c1eae56b46145db8c5fb670301a6579d888",
+    "size": 127670282,
+    "date": "2026-12-29T14:09:11Z",
     "beta": false,
-    "notes": "[Windows x64 · ZIP](https://github.com/alsolanes/sobirania-releases/releases/download/v0.13.0/Sobirania-Windows.zip) · [Android · APK](https://github.com/alsolanes/sobirania-releases/releases/download/v0.13.0/Sobirania.apk)\n\n## L’últim tren de la vall\n\n**Sis trens, set crèdits i una promesa que sortirà als diaris.** Presideixes la comissió del ferrocarril des de l’oposició. Ripoll reclama places per als viatgers, Puigcerdà necessita obres i algú et vol pagar per reservar vagons de mercaderies. Pots salvar la línia, guanyar una moció de censura i evitar una guerra amb França?\n\nEntra a **Nova partida → L’últim tren de la vall → Juga ara**. Tria el primer pacte, carrega els vagons i segueix el tren sobre el mapa. La guerra és opcional. Quan acabis, continua amb el mateix partit i les conseqüències de les teves decisions.\n\n![El tren en 3D a l’andana de la vall](https://github.com/alsolanes/sobirania-releases/blob/main/docs/0.13.0/linia-portada.png)\n\n### Ja governes?\n\nToca el **càrrec a la barra superior** o prem **Q**. «Sondeig» indica una previsió. Si ets candidat, encara et cal guanyar la investidura.\n\n- **Per governar ara** obre **Menú → Càrrec i mode**. Tria **Recupera la presidència** o **Passa a Sense límits** i després **Desa una fita i governa**. Pots tornar enrere a **Partides → Fites**.\n- **Per recuperar el saldo** en una partida de Sense límits, toca **saldo daurat → Reposa fins a 9.999 cr.** Les eleccions anticipades en aquest mode ja mantenen una dotació mínima de 9.999 crèdits.\n- **Per començar directament al govern**, tria **Nova partida → Sense límits → Comença al govern**.\n\n### Els rivals també juguen\n\nA **De la plaça al Parlament** pots triar entre campanya **Competida** i **Clàssica**. A la competida, entra a **Rivals** o prem **E**. Cada setmana tens una resposta. Investiga el pla d’un partit, disputa-li la comarca, fes una promesa o negocia una treva. Incomplir un compromís pot acabar en un ultimàtum d’un soci.\n\n![Plans setmanals dels rivals al tauler de 43 comarques](https://github.com/alsolanes/sobirania-releases/blob/main/docs/0.13.0/disputa-tauler.png)\n\nA **Taller → Persona** hi tens la galeria de retrats. Els portaveus, el gabinet i els presentadors conserven la seva identitat d’una escena a l’altra. Quan personalitzes el teu retrat pots mantenir el nom o adoptar el del personatge.\n\n[Guia del tren](https://github.com/alsolanes/sobirania-releases/blob/main/docs/0.13.0/GUIA.md#lúltim-tren-de-la-vall) · [Càrrec i mode](https://github.com/alsolanes/sobirania-releases/blob/main/docs/0.13.0/GUIA.md#càrrec-i-mode) · [Guia dels rivals](https://github.com/alsolanes/sobirania-releases/blob/main/docs/0.13.0/GUIA.md#la-campanya-competida) · [Propostes de futur](https://github.com/alsolanes/sobirania-releases/blob/main/docs/0.13.0/DISSENY.md)\n\nA Windows pots ajustar la sincronització vertical des d’**Opcions**. En pantalles de més de 90 Hz, el joc prioritza la fluïdesa a la primera arrencada.\n\nLes portaveus i els portaveus, els pactes, les traïcions, els escàndols i les decisions dels rivals són **ficció política**. L’arxiu d’eleccions identifica les dades històriques per separat.\n\nInstal·la la 0.13.0 a tots dos dispositius per reprendre la negociació, el cara a cara, les obres o una guerra a mig fer. El núvol és opcional i necessita un compte de Nextcloud o una carpeta WebDAV amb HTTPS. En local pots jugar sense connexió.\n\n[Guia il·lustrada del joc](https://github.com/alsolanes/sobirania-releases/blob/main/docs/0.13.0/GUIA.md) · [Configura el núvol](https://github.com/alsolanes/sobirania-releases/blob/main/docs/0.13.0/GUIA.md#partides-al-núvol) · [Controls](https://github.com/alsolanes/sobirania-releases/blob/main/docs/0.13.0/GUIA.md#controls)\n\n### Instal·lació i actualitzacions\n\nA Windows, extreu el ZIP en una carpeta d’usuari amb permisos d’escriptura i obre Sobirania.exe. L’executable no té signatura Authenticode. A Android, instal·la l’APK i gira el dispositiu en horitzontal per jugar.\n\nDes de la 0.2.0, el joc consulta aquest canal en obrir-se i descarrega la nova versió. Comprova la signatura del manifest i el resum SHA-256. A Windows s’aplica en sortir. A Android cal confirmar la instal·lació. Ho pots desactivar a **Versió**. Pot consumir dades mòbils. Si tens la 0.1.1, actualitza manualment sense desinstal·lar l’aplicació. La 0.1 de depuració té les dades separades.\n\nLes partides locals es conserven. Abans d’actualitzar convé conservar una còpia. Obre les còpies amb la mateixa versió del joc o una de posterior compatible.\n\n## Dades i llicències\n\nArxiu del Parlament de Catalunya, 1980–2024. [Idescat · vots](https://www.idescat.cat/pub/?id=elepc&n=6011&geo=com) i [dades generals](https://www.idescat.cat/pub/?id=elepc&n=389&geo=prov). Els escenaris, els pactes, les reaccions dels personatges i els resultats de la partida són ficticis. La projecció pondera la implantació territorial a partir de 2024 i reparteix els escons per circumscripció. El mapa mostra els límits actuals.\n\nVisites urbanes i",
+    "notes": "# Sobirania 0.14.0 · El port i la cadira buida\n\n**Juga en vertical.** Gira el mòbil o fes més alta la finestra del PC. Tens el càrrec, la caixa i els escons a dalt, la comarca a baix i el mapa al centre. A Android també pots fixar l’orientació a Opcions.\n\n**Què val el vot d’un soci?** Una vaga paralitza el port de Barcelona. Disposes de tres rondes i dos recessos per reunir 68 suports. Una concessió pot desencallar els vots o disparar el risc d’escàndol. Si ja has completat un trajecte amb èxit a la vall, obrir el corredor ferroviari et surt de franc.\n\n**Per començar**, toca El port, entra a Agenda o prem U. A Política pots valorar les ofertes dels grups i veure quin termini tens per respondre.\n\nEls esdeveniments i els portaveus són ficticis. Per a Windows, descomprimeix Sobirania-Windows.zip. Per a Android, instal·la Sobirania.apk.\n",
     "desc": "Sobirania · Joc d’estratègia política en català per a Windows i Android. Descàrregues i documentació.",
-    "type": "Jocs",
-    "replaces": []
+    "type": "Jocs"
   },
   {
     "pkg": "cat.sundayleague.hero.seasonqa",
@@ -68,7 +67,8 @@
     "beta": false,
     "notes": "Futbol 5.31.1 · Més varietat entre propietàries i propietaris. 186 noms i 284 cognoms. Les herències conserven un cognom familiar.\n\nInstal·la llegendes.apk a Android. Conserva la instal·lació anterior si té la mateixa signatura.\nLes versions següents es poden buscar a Opcions → Actualitzacions.\n\nWindows x64 · Extreu el ZIP en una carpeta nova i executa Llegendes.exe. Cal WebView2.\n\nSHA-256 Android · f8ddaf7f240085d81900b6a38be2cf3f46f11805be47433938de67e5bb76ac69\nSHA-256 Windows · 3302de558f058c8ecd6f22b9876e791ca0ebf01b8a72341476f76ed329d284e7",
     "desc": "Versions de prova per a Android de Llegendes de Regional. Descarrega llegendes.apk des de Releases.",
-    "type": "Jocs"
+    "type": "Jocs",
+    "replaces": []
   },
   {
     "pkg": "com.alsol.cronica_dels_regnes",
@@ -180,20 +180,19 @@
   },
   {
     "pkg": "xyz.solanes.gregal.vents",
-    "code": 401,
-    "v": "2.1.95-vents",
+    "code": 403,
+    "v": "2.1.97-vents",
     "cert": "1d8afee44182e2190c99405052374aca9666b0170b29cad57f56a229e8fa6c6b",
     "name": "Gregal Vents",
     "distribution": true,
     "repo": "gregal",
-    "url": "https://github.com/alsolanes/gregal/releases/download/v2.1.95/Gregal-Vents-2.1.95.apk",
-    "hash": "fad31cb709a44ebb04a35dd24613a765cea495c6b6822822dd75a7ad681bd52e",
-    "size": 71313875,
-    "date": "2026-12-29T09:19:59Z",
+    "url": "https://github.com/alsolanes/gregal/releases/download/v2.1.97/Gregal-Vents-2.1.97.apk",
+    "hash": "b20c95573bbe6f8f66b3e86c5b4b082ed7dbed540cb60edd559b06b6ca09ea81",
+    "size": 71333263,
+    "date": "2026-12-29T15:29:41Z",
     "beta": false,
-    "notes": "## Nou xat de Gregal Vents per a Android\n\n- Gregal Vents per a Android estrena una capçalera centrada amb el rol del vent i un camp d’escriptura flotant amb selector de model. Els missatges s’esvaeixen sota els controls durant el desplaçament.\n- El tema fosc combina verd petroli i menta. Les icones del fil indiquen què fa el vent sense anells giratoris ni partícules sobre l’avatar.\n\n## Downloads\n\n- **Gregal-Setup-2.1.95-x64.exe**: Windows installer with automatic updates.\n- **Gregal-Portable-2.1.95-x64.exe**: portable Windows app (no automatic updates).\n- **gregal-vents-version.json**: update manifest for the Gregal Vents Android app (its APKs are attached to the release that introduced them).\n- **SHA256SUMS.txt**: checksums of the Windows packages. Installer updates use the included latest.yml and blockmap.\n\nWindows packages are unsigned: if SmartScreen stops the installer, choose More info → Run anyway.\n",
+    "notes": "## Privacitat als xats compartits i selector de model a Android\n\n- Els xats compartits de Vents separen les instruccions i el rol privats del perfil públic. El cap de gabinet fa servir la identitat del grup. Una salutació senzilla ja no reprèn temes anteriors i les opcions suggerides pels vents queden fora del context de la conversa.\n- A Android, el selector de model apareix quan actives el camp d’escriptura i s’amaga en tancar el teclat o enviar el missatge. El xat conserva el model triat.\n\n## Downloads\n\n- **Gregal-Setup-2.1.97-x64.exe**: Windows installer with automatic updates.\n- **Gregal-Portable-2.1.97-x64.exe**: portable Windows app (no automatic updates).\n- **gregal-vents-version.json**: update manifest for the Gregal Vents Android app (its APKs are attached to the release that introduced them).\n- **SHA256SUMS.txt**: checksums of the Windows packages. Installer updates use the included latest.yml and blockmap.\n\nWindows packages are unsigned: if SmartScreen stops the installer, choose More info → Run anyway.\n",
     "desc": "Repository for the Gregal coding agent.",
-    "type": "Eines",
-    "replaces": []
+    "type": "Eines"
   }
 ]
