@@ -14,7 +14,8 @@
     "beta": false,
     "notes": "Bàsquet 1.5.1 · Més varietat entre propietàries i propietaris. 186 noms i 284 cognoms. Les herències conserven un cognom familiar.\n\nBaixa **basquet.apk** des del mòbil i obre’l. Si ja tens una versió anterior, instal·la’l a sobre: no cal desinstal·lar res. Conviu amb Llegendes de Regional.\n\nLes versions següents es busquen soles en obrir el joc o a Opcions → Actualitzacions.\n\nWindows x64 · Extreu el ZIP en una carpeta nova i executa LlegendesDeBasquet.exe. Cal WebView2.\n\nSHA-256 Android · 5d9852652dad82defa321163c7c8c55fd0d1575276efe4fbdaf04b4c586acf3e\nSHA-256 Windows · 817d931cf061c45c933cbde27b0769735a69e245c27523600eaa5ccc2d0cfca2",
     "desc": "Versions de prova per a Android de Llegendes de Bàsquet. Descarrega basquet.apk des de Releases.",
-    "type": "Jocs"
+    "type": "Jocs",
+    "replaces": []
   },
   {
     "pkg": "cat.elpoble.joc",
@@ -54,21 +55,20 @@
   },
   {
     "pkg": "cat.sundayleague.hero.seasonqa",
-    "code": 84,
-    "v": "5.31.0",
+    "code": 85,
+    "v": "5.31.1",
     "cert": "1d8afee44182e2190c99405052374aca9666b0170b29cad57f56a229e8fa6c6b",
     "name": "Llegendes de Regional",
     "distribution": true,
     "repo": "llegendes-de-regional-releases",
-    "url": "https://github.com/alsolanes/llegendes-de-regional-releases/releases/download/v5.31.0-2cc3ec753d4e/llegendes.apk",
-    "hash": "2cc3ec753d4eb2c97d4537b43ed20c1009b96692663306ab77613d8599926153",
-    "size": 198983852,
-    "date": "2026-12-29T13:48:09Z",
+    "url": "https://github.com/alsolanes/llegendes-de-regional-releases/releases/download/v5.31.1-f8ddaf7f2400/llegendes.apk",
+    "hash": "f8ddaf7f240085d81900b6a38be2cf3f46f11805be47433938de67e5bb76ac69",
+    "size": 198985888,
+    "date": "2026-12-29T14:03:31Z",
     "beta": false,
-    "notes": "Futbol 5.31.0 · Passeig 3D més ràpid. Prova el repte de cinc xuts al carrer i supera el teu rècord a cada poble.\n\nInstal·la llegendes.apk a Android. Conserva la instal·lació anterior si té la mateixa signatura.\nLes versions següents es poden buscar a Opcions → Actualitzacions.\n\nWindows x64 · Extreu el ZIP en una carpeta nova i executa Llegendes.exe. Cal WebView2.\n\nSHA-256 Android · 2cc3ec753d4eb2c97d4537b43ed20c1009b96692663306ab77613d8599926153\nSHA-256 Windows · 5773aa1ac18dad4fd5bfa10cad9d6edf922dd96332c664417f9c29dcdc7c0711",
+    "notes": "Futbol 5.31.1 · Més varietat entre propietàries i propietaris. 186 noms i 284 cognoms. Les herències conserven un cognom familiar.\n\nInstal·la llegendes.apk a Android. Conserva la instal·lació anterior si té la mateixa signatura.\nLes versions següents es poden buscar a Opcions → Actualitzacions.\n\nWindows x64 · Extreu el ZIP en una carpeta nova i executa Llegendes.exe. Cal WebView2.\n\nSHA-256 Android · f8ddaf7f240085d81900b6a38be2cf3f46f11805be47433938de67e5bb76ac69\nSHA-256 Windows · 3302de558f058c8ecd6f22b9876e791ca0ebf01b8a72341476f76ed329d284e7",
     "desc": "Versions de prova per a Android de Llegendes de Regional. Descarrega llegendes.apk des de Releases.",
-    "type": "Jocs",
-    "replaces": []
+    "type": "Jocs"
   },
   {
     "pkg": "com.alsol.cronica_dels_regnes",
