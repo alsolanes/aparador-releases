@@ -109,18 +109,18 @@
   },
   {
     "pkg": "com.marea.marea",
-    "code": 331,
-    "v": "2.1.21",
+    "code": 332,
+    "v": "2.1.22",
     "cert": "e78e76cc2a4d001c26f8fc9001fa4069c90fad8cc69312abd3dd2b588ef5c194",
     "name": "Marea",
     "distribution": true,
     "repo": "marea-releases",
-    "url": "https://github.com/alsolanes/marea-releases/releases/download/v2.1.21/Marea.apk",
-    "hash": "affd2a6e49b7383f3dc0329afd291c184bd565e853931446bdf736d5b2358214",
-    "size": 7660064,
-    "date": "2026-12-29T19:53:07Z",
+    "url": "https://github.com/alsolanes/marea-releases/releases/download/v2.1.22/Marea.apk",
+    "hash": "e25af214bcc4586b41ff7faab8982dcd5837b91c379323916b69c1c6d6a5c574",
+    "size": 7660068,
+    "date": "2026-12-30T01:18:47Z",
     "beta": false,
-    "notes": "Moments infantils: selecció d'àlbums equilibrada per artista (SX3/Dàmaris ja no ho omplen tot) i llista d'infantil sense cache vella (el retag d'El Pot Petit i els nous artistes surt a l'acte).\n",
+    "notes": "Secció Musicals a l'Inici: 48 espectacles (Broadway, West End, francesos i catalans) amb àlbums en versió original i en castellà quan existeix.\n",
     "desc": "Reprodueix la teva biblioteca de música de Navidrome amb Android i Android Auto.",
     "type": "Eines"
   },
@@ -193,6 +193,7 @@
     "beta": false,
     "notes": "## Persistent al fil i Objectiu en segon pla\n\n- Al web, a l’escriptori i a Android, el selector del xat permet triar Normal, Persistent o Objectiu. Amb /persistent, Codi i els vents en converses privades mantenen el context, les eines i els permisos del fil i poden revisar la resposta abans de mostrar-la. Amb /normal tornes al mode habitual.\n- Amb /objectiu o /goal, cada encàrrec es treballa en segon pla amb una revisió per rondes. Gregal té en compte el temps restant i detecta quan les rondes es repeteixen sense aportar proves noves.\n- Després d’un reinici, les redaccions d’Objectiu sense eines ni límit de cost es poden reprendre una vegada si encara queden temps i rondes. Les feines amb eines requereixen una represa manual.\n\n## Downloads\n\n- **Gregal-Setup-2.1.98-x64.exe**: Windows installer with automatic updates.\n- **Gregal-Portable-2.1.98-x64.exe**: portable Windows app (no automatic updates).\n- **gregal-vents-version.json**: update manifest for the Gregal Vents Android app (its APKs are attached to the release that introduced them).\n- **SHA256SUMS.txt**: checksums of the Windows packages. Installer updates use the included latest.yml and blockmap.\n\nWindows packages are unsigned: if SmartScreen stops the installer, choose More info → Run anyway.\n",
     "desc": "Repository for the Gregal coding agent.",
-    "type": "Eines"
+    "type": "Eines",
+    "replaces": []
   }
 ]
