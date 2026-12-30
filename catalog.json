@@ -14,7 +14,8 @@
     "beta": false,
     "notes": "Bàsquet 1.6.0 · Estrena pista, graderia i marcador. Fes saltar el defensa amb una finta i aprofita el tir ràpid. Practica l’un contra un, corre el contraatac amb espai i reviu les millors jugades des de l’acta. El refresc el paga qui ha saltat.\n\nBaixa **basquet.apk** des del mòbil i obre’l. Si ja tens una versió anterior, instal·la’l a sobre sense desinstal·lar res. Conviu amb Llegendes de Regional.\n\nLes versions següents es busquen soles en obrir el joc o a Opcions → Actualitzacions.\n\nWindows x64 · Extreu el ZIP en una carpeta nova i executa LlegendesDeBasquet.exe. Cal WebView2.\n\nSHA-256 Android · 86650a20803a567b1edd4272c125a3cb98e3df15dc59125be49e61deeb0caf0a\nSHA-256 Windows · e3f9776d7959742e6c05efdc4f262bddbb8647879b41ba0c1c53d247dcf83aa0",
     "desc": "Versions de prova per a Android de Llegendes de Bàsquet. Descarrega basquet.apk des de Releases.",
-    "type": "Jocs"
+    "type": "Jocs",
+    "replaces": []
   },
   {
     "pkg": "cat.elpoble.joc",
@@ -36,18 +37,18 @@
   },
   {
     "pkg": "cat.sobirania.estrategia",
-    "code": 10000,
-    "v": "1.0.0",
+    "code": 20000,
+    "v": "2.0.0",
     "cert": "2d75172c7cc5552ff06ed588a6f630d71ecac37757a80297f3932d14a4345b53",
     "name": "Sobirania",
     "distribution": true,
     "repo": "sobirania-releases",
-    "url": "https://github.com/alsolanes/sobirania-releases/releases/download/v1.0.0/Sobirania.apk",
-    "hash": "04d78540abab06abfbc1a53aed56cc49b31dc63f6171281d9bf620ee63d04a46",
-    "size": 127720443,
-    "date": "2026-12-30T09:19:48Z",
+    "url": "https://github.com/alsolanes/sobirania-releases/releases/download/v2.0.0/Sobirania.apk",
+    "hash": "d9d979912e5f48db97536f974564340f6a1d01413dff2452b9e72026b1d9d17b",
+    "size": 131490300,
+    "date": "2026-12-30T14:13:28Z",
     "beta": false,
-    "notes": "# Sobirania 1.0.0 · El teu llegat\n\nQuè queda del teu partit quan perds el govern? Obre **Agenda → Llegat** i tria la pròxima fita. Pots completar quatre rutes al llarg de diverses legislatures i conservar les portades que has protagonitzat.\n\n- Disputa tres titulars a **El minut d’or**, negocia fora d’antena i decideix què fer si es filtra la conversa.\n- Segueix la **nit electoral** en vertical. Toca una comarca, compara els resultats i passa a la investidura.\n- Troba una acció amb **Què puc fer?**, envia la militància i consulta l’ajuda des del mòbil.\n- Desa durant un duel o una negociació al port i torna a la mateixa pantalla. Protegeix una ranura abans de provar una jugada arriscada.\n- La nova pantalla d’arrencada acompanya la càrrega dels mapes en segon pla.\n\nPer actualitzar Windows, extreu el ZIP en una carpeta nova. A Android, instal·la Sobirania.apk sobre la versió anterior sense desinstal·lar-la. Les partides anteriors comencen el registre del llegat quan les obres.\n",
+    "notes": "# Sobirania 2.0.0 · Del barri al món\n\nUna veïna et demana una estació. Al teu partit volen una exclusiva. I el soci que et pot fer president et reclama els mateixos diners per a la seva comarca. Quan arribi l’hora de votar, qui et farà confiança?\n\n[Windows x64 · ZIP](https://github.com/alsolanes/sobirania-releases/releases/download/v2.0.0/Sobirania-Windows.zip) · [Android · APK](https://github.com/alsolanes/sobirania-releases/releases/download/v2.0.0/Sobirania.apk) · [Vídeo de joc](https://github.com/alsolanes/sobirania-releases/releases/download/v2.0.0/Sobirania-2.0.mp4)\n\n[Tres partides per començar](https://github.com/alsolanes/sobirania-releases/blob/main/docs/2.0.0/PROVA.md) · [Guia del joc](https://github.com/alsolanes/sobirania-releases/blob/main/docs/2.0.0/GUIA.md) · [Novetats en imatges](https://github.com/alsolanes/sobirania-releases/blob/main/docs/2.0.0/DISSENY.md)\n\n## Per començar\n\n- Si ets nou, tria **Nova partida → Campanyes → La primera pancarta**. Pots aprendre amb el rellotge aturat. El Quadern et porta a cada acció.\n- Si vols política de passadissos, prova **La cadira número 68**. Fes una oferta a La Taula, defensa el teu càrrec a les primàries i mira què publica la premsa.\n- Si et ve de gust moure blindats, prova **Els ponts de ferro** i tria on situar la base. Pots protegir-la pactant o obrir un front i negociar la pau.\n- Si vols capgirar les regles, tria **Sense límits**. Comences a la presidència amb un estat, Carta blanca i 9.999 crèdits. Obre **Despatx → Rutes → Ucronies** i convoca una convenció.\n\n## Què hi trobaràs\n\nVuit campanyes amb epílegs alternatius, vint insígnies i un joc lliure que continua després de cada història. El Despatx reuneix negociacions, primàries, escissions, crisis internes i tres mitjans de comunicació. Al mercat, 43 veïns et plantegen peticions que et poden perseguir fins al govern.\n\nDissenya un pressupost, finança obres, aprova lleis socials i mira com reaccionen les comarques. Segueix les estacions al mapa, gira el globus, envia ambaixades i gestiona aliances, proveïment, ocupacions i tractats. Vuit constitucions alternatives et deixen arribar fins a la Regència de Mèu I o el Parlament orbital. Les crisis, els personatges i les reaccions són ficticis.\n\nEn vertical, toca el número d’una unitat, indica el destí i prem **Ordres**. Abans d’obrir un front podràs revisar on es produirà el primer xoc i quin cost polític tindrà. Quan s’aturi el rellotge, prem **Combat 3D** per veure la repetició.\n\nPer trobar una acció, toca **Cerca** al Despatx o prem **F7**. **F2** obre el Quadern i **F3** els Terminis. Hi ha opcions de contrast alt, lectura ampliada, menys moviment i pausa preventiva. Dos temes nous acompanyen la diplomàcia i els fronts.\n\n## Instal·lació i partides\n\nA Windows x64, extreu **Sobirania-Windows.zip** en una carpeta nova i executa **Sobirania.exe**. La guia i les llicències són al ZIP. L’executable no té signatura Authenticode. A Android, instal·la **Sobirania.apk** sobre la versió de distribució anterior sense desinstal·lar-la. Confirma la instal·lació quan t’ho demani el sistema. Pots jugar en vertical o en horitzontal.\n\nConserva una còpia de la partida anterior. La versió 2.0 estrena un format de desament. Si fas servir la sincronització opcional amb Nextcloud o WebDAV, actualitza tots dos dispositius abans de continuar. Comprova l’última sincronització abans de canviar d’aparell.\n\nLes dades d’OpenStreetMap i les taules electorals es poden consultar per separat a **Carrers-ODbL.zip** i **Atles-electoral.zip**. El joc ja incorpora els fitxers necessaris per jugar sense connexió.\n",
     "desc": "Sobirania · Joc d’estratègia política en català per a Windows i Android. Descàrregues i documentació.",
     "type": "Jocs"
   },
@@ -66,7 +67,8 @@
     "beta": false,
     "notes": "Estrena gespa, graderia i marcador. Fes picar el defensa amb una finta de xut, prova el repte Un contra un i celebra el gol amb la colla. La calçotada continua en joc.\n\nInstal·la llegendes.apk a Android. Conserva la instal·lació anterior si té la mateixa signatura.\nLes versions següents es poden buscar a Opcions → Actualitzacions.\n\nWindows x64 · Extreu el ZIP en una carpeta nova i executa Llegendes.exe. Cal WebView2.\n\nSHA-256 Android · 31e9d87c69748d5203b2ad6381d39a6ab717efe25408e9448354f93f709009a2\nSHA-256 Windows · 7b05660b916595c374f68a4521d684e532572b0e3599fe6eb20af7f790f540d0",
     "desc": "Versions de prova per a Android de Llegendes de Regional. Descarrega llegendes.apk des de Releases.",
-    "type": "Jocs"
+    "type": "Jocs",
+    "replaces": []
   },
   {
     "pkg": "com.alsol.cronica_dels_regnes",
