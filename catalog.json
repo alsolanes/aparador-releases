@@ -50,7 +50,8 @@
     "beta": false,
     "notes": "# Sobirania 2.0.0 · Del barri al món\n\nUna veïna et demana una estació. Al teu partit volen una exclusiva. I el soci que et pot fer president et reclama els mateixos diners per a la seva comarca. Quan arribi l’hora de votar, qui et farà confiança?\n\n[Windows x64 · ZIP](https://github.com/alsolanes/sobirania-releases/releases/download/v2.0.0/Sobirania-Windows.zip) · [Android · APK](https://github.com/alsolanes/sobirania-releases/releases/download/v2.0.0/Sobirania.apk) · [Vídeo de joc](https://github.com/alsolanes/sobirania-releases/releases/download/v2.0.0/Sobirania-2.0.mp4)\n\n[Tres partides per començar](https://github.com/alsolanes/sobirania-releases/blob/main/docs/2.0.0/PROVA.md) · [Guia del joc](https://github.com/alsolanes/sobirania-releases/blob/main/docs/2.0.0/GUIA.md) · [Novetats en imatges](https://github.com/alsolanes/sobirania-releases/blob/main/docs/2.0.0/DISSENY.md)\n\n## Per començar\n\n- Si ets nou, tria **Nova partida → Campanyes → La primera pancarta**. Pots aprendre amb el rellotge aturat. El Quadern et porta a cada acció.\n- Si vols política de passadissos, prova **La cadira número 68**. Fes una oferta a La Taula, defensa el teu càrrec a les primàries i mira què publica la premsa.\n- Si et ve de gust moure blindats, prova **Els ponts de ferro** i tria on situar la base. Pots protegir-la pactant o obrir un front i negociar la pau.\n- Si vols capgirar les regles, tria **Sense límits**. Comences a la presidència amb un estat, Carta blanca i 9.999 crèdits. Obre **Despatx → Rutes → Ucronies** i convoca una convenció.\n\n## Què hi trobaràs\n\nVuit campanyes amb epílegs alternatius, vint insígnies i un joc lliure que continua després de cada història. El Despatx reuneix negociacions, primàries, escissions, crisis internes i tres mitjans de comunicació. Al mercat, 43 veïns et plantegen peticions que et poden perseguir fins al govern.\n\nDissenya un pressupost, finança obres, aprova lleis socials i mira com reaccionen les comarques. Segueix les estacions al mapa, gira el globus, envia ambaixades i gestiona aliances, proveïment, ocupacions i tractats. Vuit constitucions alternatives et deixen arribar fins a la Regència de Mèu I o el Parlament orbital. Les crisis, els personatges i les reaccions són ficticis.\n\nEn vertical, toca el número d’una unitat, indica el destí i prem **Ordres**. Abans d’obrir un front podràs revisar on es produirà el primer xoc i quin cost polític tindrà. Quan s’aturi el rellotge, prem **Combat 3D** per veure la repetició.\n\nPer trobar una acció, toca **Cerca** al Despatx o prem **F7**. **F2** obre el Quadern i **F3** els Terminis. Hi ha opcions de contrast alt, lectura ampliada, menys moviment i pausa preventiva. Dos temes nous acompanyen la diplomàcia i els fronts.\n\n## Instal·lació i partides\n\nA Windows x64, extreu **Sobirania-Windows.zip** en una carpeta nova i executa **Sobirania.exe**. La guia i les llicències són al ZIP. L’executable no té signatura Authenticode. A Android, instal·la **Sobirania.apk** sobre la versió de distribució anterior sense desinstal·lar-la. Confirma la instal·lació quan t’ho demani el sistema. Pots jugar en vertical o en horitzontal.\n\nConserva una còpia de la partida anterior. La versió 2.0 estrena un format de desament. Si fas servir la sincronització opcional amb Nextcloud o WebDAV, actualitza tots dos dispositius abans de continuar. Comprova l’última sincronització abans de canviar d’aparell.\n\nLes dades d’OpenStreetMap i les taules electorals es poden consultar per separat a **Carrers-ODbL.zip** i **Atles-electoral.zip**. El joc ja incorpora els fitxers necessaris per jugar sense connexió.\n",
     "desc": "Sobirania · Joc d’estratègia política en català per a Windows i Android. Descàrregues i documentació.",
-    "type": "Jocs"
+    "type": "Jocs",
+    "replaces": []
   },
   {
     "pkg": "cat.sundayleague.hero.seasonqa",
@@ -162,21 +163,20 @@
   },
   {
     "pkg": "xyz.solanes.aparador",
-    "code": 9,
-    "v": "1.3.1",
+    "code": 10,
+    "v": "1.3.2",
     "cert": "f6e77dcb65202dbc934421f6deb6ff0ea79c158066c72ec4a5cea9cefc66603b",
     "name": "Aparador",
     "distribution": true,
     "repo": "aparador-releases",
-    "url": "https://github.com/alsolanes/aparador-releases/releases/download/v1.3.1/Aparador.apk",
-    "hash": "4e655cb2394383ae2e80d1a0c704f0d5639cb20fe1a844c07da1bbe47a9e9e91",
-    "size": 1407809,
-    "date": "2026-12-28T05:45:08Z",
+    "url": "https://github.com/alsolanes/aparador-releases/releases/download/v1.3.2/Aparador.apk",
+    "hash": "b79f44d10c91a753d62d89496b9a6afee67706b84c43ee8c48d61496ca3feb8a",
+    "size": 1891270,
+    "date": "2026-12-30T15:46:47Z",
     "beta": false,
-    "notes": "Comprova directament les versions de Gregal Vents quan obres l’Aparador i en segon pla. L’avís ja pot arribar abans que s’actualitzi el catàleg. Es mantenen les comprovacions del paquet, la signatura i l’empremta de l’APK.",
+    "notes": "Nova imatge de Llegendes de Bàsquet. Estrenem icona, portada i tres captures del joc. Actualitza Aparador per veure-les al mòbil.",
     "desc": "Aparador · Botiga Android de jocs i eines en català",
-    "type": "Eines",
-    "replaces": []
+    "type": "Eines"
   },
   {
     "pkg": "xyz.solanes.gregal.vents",
