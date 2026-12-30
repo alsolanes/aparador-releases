@@ -50,7 +50,8 @@
     "beta": false,
     "notes": "# Sobirania 0.14.0 · El port i la cadira buida\n\n**Juga en vertical.** Gira el mòbil o fes més alta la finestra del PC. Tens el càrrec, la caixa i els escons a dalt, la comarca a baix i el mapa al centre. A Android també pots fixar l’orientació a Opcions.\n\n**Què val el vot d’un soci?** Una vaga paralitza el port de Barcelona. Disposes de tres rondes i dos recessos per reunir 68 suports. Una concessió pot desencallar els vots o disparar el risc d’escàndol. Si ja has completat un trajecte amb èxit a la vall, obrir el corredor ferroviari et surt de franc.\n\n**Per començar**, toca El port, entra a Agenda o prem U. A Política pots valorar les ofertes dels grups i veure quin termini tens per respondre.\n\nEls esdeveniments i els portaveus són ficticis. Per a Windows, descomprimeix Sobirania-Windows.zip. Per a Android, instal·la Sobirania.apk.\n",
     "desc": "Sobirania · Joc d’estratègia política en català per a Windows i Android. Descàrregues i documentació.",
-    "type": "Jocs"
+    "type": "Jocs",
+    "replaces": []
   },
   {
     "pkg": "cat.sundayleague.hero.seasonqa",
@@ -108,21 +109,20 @@
   },
   {
     "pkg": "com.marea.marea",
-    "code": 328,
-    "v": "2.1.18",
+    "code": 331,
+    "v": "2.1.21",
     "cert": "e78e76cc2a4d001c26f8fc9001fa4069c90fad8cc69312abd3dd2b588ef5c194",
     "name": "Marea",
     "distribution": true,
     "repo": "marea-releases",
-    "url": "https://github.com/alsolanes/marea-releases/releases/download/v2.1.18/release-marea.apk",
-    "hash": "7d21176a212fdeb0b3194df4f0f023c793004b7d17c596562b3e7a1eb76e6818",
+    "url": "https://github.com/alsolanes/marea-releases/releases/download/v2.1.21/Marea.apk",
+    "hash": "affd2a6e49b7383f3dc0329afd291c184bd565e853931446bdf736d5b2358214",
     "size": 7660064,
-    "date": "2026-12-27T11:01:53Z",
+    "date": "2026-12-29T19:53:07Z",
     "beta": false,
-    "notes": "Reprodueix la teva biblioteca de música de Navidrome amb Android i Android Auto.",
+    "notes": "Moments infantils: selecció d'àlbums equilibrada per artista (SX3/Dàmaris ja no ho omplen tot) i llista d'infantil sense cache vella (el retag d'El Pot Petit i els nous artistes surt a l'acte).\n",
     "desc": "Reprodueix la teva biblioteca de música de Navidrome amb Android i Android Auto.",
-    "type": "Eines",
-    "replaces": []
+    "type": "Eines"
   },
   {
     "pkg": "com.riskgame.risk_narrative",
@@ -180,18 +180,18 @@
   },
   {
     "pkg": "xyz.solanes.gregal.vents",
-    "code": 403,
-    "v": "2.1.97-vents",
+    "code": 404,
+    "v": "2.1.98-vents",
     "cert": "1d8afee44182e2190c99405052374aca9666b0170b29cad57f56a229e8fa6c6b",
     "name": "Gregal Vents",
     "distribution": true,
     "repo": "gregal",
-    "url": "https://github.com/alsolanes/gregal/releases/download/v2.1.97/Gregal-Vents-2.1.97.apk",
-    "hash": "b20c95573bbe6f8f66b3e86c5b4b082ed7dbed540cb60edd559b06b6ca09ea81",
-    "size": 71333263,
-    "date": "2026-12-29T15:29:41Z",
+    "url": "https://github.com/alsolanes/gregal/releases/download/v2.1.98/Gregal-Vents-2.1.98.apk",
+    "hash": "a6e6010e1dc68e869c8c0dd416c7b3c9812f66ee16003ea71ee178fe14afade2",
+    "size": 71356059,
+    "date": "2026-12-29T22:01:34Z",
     "beta": false,
-    "notes": "## Privacitat als xats compartits i selector de model a Android\n\n- Els xats compartits de Vents separen les instruccions i el rol privats del perfil públic. El cap de gabinet fa servir la identitat del grup. Una salutació senzilla ja no reprèn temes anteriors i les opcions suggerides pels vents queden fora del context de la conversa.\n- A Android, el selector de model apareix quan actives el camp d’escriptura i s’amaga en tancar el teclat o enviar el missatge. El xat conserva el model triat.\n\n## Downloads\n\n- **Gregal-Setup-2.1.97-x64.exe**: Windows installer with automatic updates.\n- **Gregal-Portable-2.1.97-x64.exe**: portable Windows app (no automatic updates).\n- **gregal-vents-version.json**: update manifest for the Gregal Vents Android app (its APKs are attached to the release that introduced them).\n- **SHA256SUMS.txt**: checksums of the Windows packages. Installer updates use the included latest.yml and blockmap.\n\nWindows packages are unsigned: if SmartScreen stops the installer, choose More info → Run anyway.\n",
+    "notes": "## Persistent al fil i Objectiu en segon pla\n\n- Al web, a l’escriptori i a Android, el selector del xat permet triar Normal, Persistent o Objectiu. Amb /persistent, Codi i els vents en converses privades mantenen el context, les eines i els permisos del fil i poden revisar la resposta abans de mostrar-la. Amb /normal tornes al mode habitual.\n- Amb /objectiu o /goal, cada encàrrec es treballa en segon pla amb una revisió per rondes. Gregal té en compte el temps restant i detecta quan les rondes es repeteixen sense aportar proves noves.\n- Després d’un reinici, les redaccions d’Objectiu sense eines ni límit de cost es poden reprendre una vegada si encara queden temps i rondes. Les feines amb eines requereixen una represa manual.\n\n## Downloads\n\n- **Gregal-Setup-2.1.98-x64.exe**: Windows installer with automatic updates.\n- **Gregal-Portable-2.1.98-x64.exe**: portable Windows app (no automatic updates).\n- **gregal-vents-version.json**: update manifest for the Gregal Vents Android app (its APKs are attached to the release that introduced them).\n- **SHA256SUMS.txt**: checksums of the Windows packages. Installer updates use the included latest.yml and blockmap.\n\nWindows packages are unsigned: if SmartScreen stops the installer, choose More info → Run anyway.\n",
     "desc": "Repository for the Gregal coding agent.",
     "type": "Eines"
   }
