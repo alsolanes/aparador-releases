@@ -1,21 +1,20 @@
 [
   {
     "pkg": "cat.basquet.diumenge.prova",
-    "code": 15,
-    "v": "1.6.0",
+    "code": 16,
+    "v": "1.6.1",
     "cert": "1d8afee44182e2190c99405052374aca9666b0170b29cad57f56a229e8fa6c6b",
     "name": "Llegendes de Bàsquet",
     "distribution": true,
     "repo": "llegendes-de-basquet-releases",
-    "url": "https://github.com/alsolanes/llegendes-de-basquet-releases/releases/download/v1.6.0-86650a20803a/basquet.apk",
-    "hash": "86650a20803a567b1edd4272c125a3cb98e3df15dc59125be49e61deeb0caf0a",
-    "size": 181328993,
-    "date": "2026-12-30T09:21:44Z",
+    "url": "https://github.com/alsolanes/llegendes-de-basquet-releases/releases/download/v1.6.1-b729f56e98e8/basquet.apk",
+    "hash": "b729f56e98e8cf9b6f38c36e16a7b140254b59302a0a834638d60fd52ba143c9",
+    "size": 183381553,
+    "date": "2026-12-30T15:58:41Z",
     "beta": false,
-    "notes": "Bàsquet 1.6.0 · Estrena pista, graderia i marcador. Fes saltar el defensa amb una finta i aprofita el tir ràpid. Practica l’un contra un, corre el contraatac amb espai i reviu les millors jugades des de l’acta. El refresc el paga qui ha saltat.\n\nBaixa **basquet.apk** des del mòbil i obre’l. Si ja tens una versió anterior, instal·la’l a sobre sense desinstal·lar res. Conviu amb Llegendes de Regional.\n\nLes versions següents es busquen soles en obrir el joc o a Opcions → Actualitzacions.\n\nWindows x64 · Extreu el ZIP en una carpeta nova i executa LlegendesDeBasquet.exe. Cal WebView2.\n\nSHA-256 Android · 86650a20803a567b1edd4272c125a3cb98e3df15dc59125be49e61deeb0caf0a\nSHA-256 Windows · e3f9776d7959742e6c05efdc4f262bddbb8647879b41ba0c1c53d247dcf83aa0",
+    "notes": "Android 1.6.1 · Nova icona del jugador a la pantalla d’inici, al menú d’aplicacions i en obrir el joc. Actualitza sense desinstal·lar. La versió de Windows es manté a la 1.6.0.\n\nBaixa **basquet.apk** des del mòbil i obre’l. Si ja tens una versió anterior, instal·la’l a sobre: no cal desinstal·lar res. Conviu amb Llegendes de Regional.\n\nLes versions següents es busquen soles en obrir el joc o a Opcions → Actualitzacions.\n\nWindows x64 · Extreu el ZIP en una carpeta nova i executa LlegendesDeBasquet.exe. Cal WebView2.\n\nSHA-256 Android · b729f56e98e8cf9b6f38c36e16a7b140254b59302a0a834638d60fd52ba143c9\nSHA-256 Windows · e3f9776d7959742e6c05efdc4f262bddbb8647879b41ba0c1c53d247dcf83aa0",
     "desc": "Versions de prova per a Android de Llegendes de Bàsquet. Descarrega basquet.apk des de Releases.",
-    "type": "Jocs",
-    "replaces": []
+    "type": "Jocs"
   },
   {
     "pkg": "cat.elpoble.joc",
@@ -176,24 +175,24 @@
     "beta": false,
     "notes": "Nova imatge de Llegendes de Bàsquet. Estrenem icona, portada i tres captures del joc. Actualitza Aparador per veure-les al mòbil.",
     "desc": "Aparador · Botiga Android de jocs i eines en català",
-    "type": "Eines"
+    "type": "Eines",
+    "replaces": []
   },
   {
     "pkg": "xyz.solanes.gregal.vents",
-    "code": 404,
-    "v": "2.1.98-vents",
+    "code": 405,
+    "v": "2.1.99-vents",
     "cert": "1d8afee44182e2190c99405052374aca9666b0170b29cad57f56a229e8fa6c6b",
     "name": "Gregal Vents",
     "distribution": true,
     "repo": "gregal",
-    "url": "https://github.com/alsolanes/gregal/releases/download/v2.1.98/Gregal-Vents-2.1.98.apk",
-    "hash": "a6e6010e1dc68e869c8c0dd416c7b3c9812f66ee16003ea71ee178fe14afade2",
-    "size": 71356059,
-    "date": "2026-12-29T22:01:34Z",
+    "url": "https://github.com/alsolanes/gregal/releases/download/v2.1.99/Gregal-Vents-2.1.99.apk",
+    "hash": "27dcb7f44b7c136b423c443ad7e684a249fafaeb300bc6eaf64eca7e9c952cb4",
+    "size": 71557083,
+    "date": "2026-12-30T15:55:52Z",
     "beta": false,
-    "notes": "## Persistent al fil i Objectiu en segon pla\n\n- Al web, a l’escriptori i a Android, el selector del xat permet triar Normal, Persistent o Objectiu. Amb /persistent, Codi i els vents en converses privades mantenen el context, les eines i els permisos del fil i poden revisar la resposta abans de mostrar-la. Amb /normal tornes al mode habitual.\n- Amb /objectiu o /goal, cada encàrrec es treballa en segon pla amb una revisió per rondes. Gregal té en compte el temps restant i detecta quan les rondes es repeteixen sense aportar proves noves.\n- Després d’un reinici, les redaccions d’Objectiu sense eines ni límit de cost es poden reprendre una vegada si encara queden temps i rondes. Les feines amb eines requereixen una represa manual.\n\n## Downloads\n\n- **Gregal-Setup-2.1.98-x64.exe**: Windows installer with automatic updates.\n- **Gregal-Portable-2.1.98-x64.exe**: portable Windows app (no automatic updates).\n- **gregal-vents-version.json**: update manifest for the Gregal Vents Android app (its APKs are attached to the release that introduced them).\n- **SHA256SUMS.txt**: checksums of the Windows packages. Installer updates use the included latest.yml and blockmap.\n\nWindows packages are unsigned: if SmartScreen stops the installer, choose More info → Run anyway.\n",
+    "notes": "## Codi amb pla tècnic, revisió independent i un escriptori més fiable\n\n- A Codi, els encàrrecs de desenvolupament complexos poden començar amb un pla tècnic. El model conserva l’objectiu quan es resumeix el fil i revisa les proves per separat abans de lliurar. Persistent permet fins a tres revisions amb canvis nous i respecta el límit de minuts configurat.\n- En crear jocs, Codi demana provar els controls reals i revisar les captures, la càmera i les animacions. El navegador informa dels recursos que fallen i de les proves que han quedat a mitges.\n- A l’escriptori, els esborranys, els adjunts, les cues i les confirmacions es mantenen al fil corresponent. La reconnexió recupera l’estat de la feina i els resultats de les ordres. Hi ha millores de teclat i de rendiment amb molts canvis a Git.\n- La revisió de Git mostra els fitxers seleccionats abans de fer un commit o enviar una proposta. Si han canviat, demana tornar-los a revisar.\n- Al web i a Android, els títols dels xats resumeixen l’encàrrec i el temps de feina diferencia les esperes de permisos. Pots obrir les previsualitzacions privades des del xat.\n- Els vents que segueixen versions a GitHub distingeixen les publicacions estables noves dels canvis en pàgines antigues.\n\n## Downloads\n\n- **Gregal-Setup-2.1.99-x64.exe**: Windows installer with automatic updates.\n- **Gregal-Portable-2.1.99-x64.exe**: portable Windows app (no automatic updates).\n- **gregal-vents-version.json**: update manifest for the Gregal Vents Android app (its APKs are attached to the release that introduced them).\n- **SHA256SUMS.txt**: checksums of the Windows packages. Installer updates use the included latest.yml and blockmap.\n\nWindows packages are unsigned: if SmartScreen stops the installer, choose More info → Run anyway.\n",
     "desc": "Repository for the Gregal coding agent.",
-    "type": "Eines",
-    "replaces": []
+    "type": "Eines"
   }
 ]
