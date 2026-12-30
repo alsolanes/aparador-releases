@@ -14,7 +14,8 @@
     "beta": false,
     "notes": "Android 1.6.1 · Nova icona del jugador a la pantalla d’inici, al menú d’aplicacions i en obrir el joc. Actualitza sense desinstal·lar. La versió de Windows es manté a la 1.6.0.\n\nBaixa **basquet.apk** des del mòbil i obre’l. Si ja tens una versió anterior, instal·la’l a sobre: no cal desinstal·lar res. Conviu amb Llegendes de Regional.\n\nLes versions següents es busquen soles en obrir el joc o a Opcions → Actualitzacions.\n\nWindows x64 · Extreu el ZIP en una carpeta nova i executa LlegendesDeBasquet.exe. Cal WebView2.\n\nSHA-256 Android · b729f56e98e8cf9b6f38c36e16a7b140254b59302a0a834638d60fd52ba143c9\nSHA-256 Windows · e3f9776d7959742e6c05efdc4f262bddbb8647879b41ba0c1c53d247dcf83aa0",
     "desc": "Versions de prova per a Android de Llegendes de Bàsquet. Descarrega basquet.apk des de Releases.",
-    "type": "Jocs"
+    "type": "Jocs",
+    "replaces": []
   },
   {
     "pkg": "cat.elpoble.joc",
@@ -193,6 +194,7 @@
     "beta": false,
     "notes": "## Codi amb pla tècnic, revisió independent i un escriptori més fiable\n\n- A Codi, els encàrrecs de desenvolupament complexos poden començar amb un pla tècnic. El model conserva l’objectiu quan es resumeix el fil i revisa les proves per separat abans de lliurar. Persistent permet fins a tres revisions amb canvis nous i respecta el límit de minuts configurat.\n- En crear jocs, Codi demana provar els controls reals i revisar les captures, la càmera i les animacions. El navegador informa dels recursos que fallen i de les proves que han quedat a mitges.\n- A l’escriptori, els esborranys, els adjunts, les cues i les confirmacions es mantenen al fil corresponent. La reconnexió recupera l’estat de la feina i els resultats de les ordres. Hi ha millores de teclat i de rendiment amb molts canvis a Git.\n- La revisió de Git mostra els fitxers seleccionats abans de fer un commit o enviar una proposta. Si han canviat, demana tornar-los a revisar.\n- Al web i a Android, els títols dels xats resumeixen l’encàrrec i el temps de feina diferencia les esperes de permisos. Pots obrir les previsualitzacions privades des del xat.\n- Els vents que segueixen versions a GitHub distingeixen les publicacions estables noves dels canvis en pàgines antigues.\n\n## Downloads\n\n- **Gregal-Setup-2.1.99-x64.exe**: Windows installer with automatic updates.\n- **Gregal-Portable-2.1.99-x64.exe**: portable Windows app (no automatic updates).\n- **gregal-vents-version.json**: update manifest for the Gregal Vents Android app (its APKs are attached to the release that introduced them).\n- **SHA256SUMS.txt**: checksums of the Windows packages. Installer updates use the included latest.yml and blockmap.\n\nWindows packages are unsigned: if SmartScreen stops the installer, choose More info → Run anyway.\n",
     "desc": "Repository for the Gregal coding agent.",
-    "type": "Eines"
+    "type": "Eines",
+    "replaces": []
   }
 ]
