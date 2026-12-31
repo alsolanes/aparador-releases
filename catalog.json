@@ -181,20 +181,19 @@
   },
   {
     "pkg": "xyz.solanes.gregal.vents",
-    "code": 405,
-    "v": "2.1.99-vents",
+    "code": 411,
+    "v": "2.1.105-vents",
     "cert": "1d8afee44182e2190c99405052374aca9666b0170b29cad57f56a229e8fa6c6b",
     "name": "Gregal Vents",
     "distribution": true,
     "repo": "gregal",
-    "url": "https://github.com/alsolanes/gregal/releases/download/v2.1.99/Gregal-Vents-2.1.99.apk",
-    "hash": "27dcb7f44b7c136b423c443ad7e684a249fafaeb300bc6eaf64eca7e9c952cb4",
-    "size": 71557083,
-    "date": "2026-12-30T15:55:52Z",
+    "url": "https://github.com/alsolanes/gregal/releases/download/v2.1.105/Gregal-Vents-2.1.105.apk",
+    "hash": "5e4a67bcb91fb3952f746257b6f6cdf907ce9db3b08309d796ccd234c5c66042",
+    "size": 72097843,
+    "date": "2026-12-31T17:16:05Z",
     "beta": false,
-    "notes": "## Codi amb pla tècnic, revisió independent i un escriptori més fiable\n\n- A Codi, els encàrrecs de desenvolupament complexos poden començar amb un pla tècnic. El model conserva l’objectiu quan es resumeix el fil i revisa les proves per separat abans de lliurar. Persistent permet fins a tres revisions amb canvis nous i respecta el límit de minuts configurat.\n- En crear jocs, Codi demana provar els controls reals i revisar les captures, la càmera i les animacions. El navegador informa dels recursos que fallen i de les proves que han quedat a mitges.\n- A l’escriptori, els esborranys, els adjunts, les cues i les confirmacions es mantenen al fil corresponent. La reconnexió recupera l’estat de la feina i els resultats de les ordres. Hi ha millores de teclat i de rendiment amb molts canvis a Git.\n- La revisió de Git mostra els fitxers seleccionats abans de fer un commit o enviar una proposta. Si han canviat, demana tornar-los a revisar.\n- Al web i a Android, els títols dels xats resumeixen l’encàrrec i el temps de feina diferencia les esperes de permisos. Pots obrir les previsualitzacions privades des del xat.\n- Els vents que segueixen versions a GitHub distingeixen les publicacions estables noves dels canvis en pàgines antigues.\n\n## Downloads\n\n- **Gregal-Setup-2.1.99-x64.exe**: Windows installer with automatic updates.\n- **Gregal-Portable-2.1.99-x64.exe**: portable Windows app (no automatic updates).\n- **gregal-vents-version.json**: update manifest for the Gregal Vents Android app (its APKs are attached to the release that introduced them).\n- **SHA256SUMS.txt**: checksums of the Windows packages. Installer updates use the included latest.yml and blockmap.\n\nWindows packages are unsigned: if SmartScreen stops the installer, choose More info → Run anyway.\n",
+    "notes": "## Compositor de Codi renovat\n\n- **Compositor de Codi renovat.** La targeta del camp d’escriure creix fins a vuit línies i s’estira amb el text i els adjunts, que ara es veuen en miniatura a dins. La X esborra el camp d’un toc, els controls s’adapten a l’amplada del mòbil sense quedar tallats i el botó d’enviar i el micròfon fan servir l’accent de l’app.\n- **Editor a pantalla completa.** Amb textos llargs apareix el botó d’ampliar, que obre l’editor a pantalla completa per escriure i enviar des d’allà mateix.\n\n## Downloads\n\n- **Gregal-Setup-2.1.105-x64.exe**: Windows installer with automatic updates.\n- **Gregal-Portable-2.1.105-x64.exe**: portable Windows app (no automatic updates).\n- **gregal-vents-version.json**: update manifest for the Gregal Vents Android app (its APKs are attached to the release that introduced them).\n- **SHA256SUMS.txt**: checksums of the Windows packages. Installer updates use the included latest.yml and blockmap.\n\nWindows packages are unsigned: if SmartScreen stops the installer, choose More info → Run anyway.\n",
     "desc": "Repository for the Gregal coding agent.",
-    "type": "Eines",
-    "replaces": []
+    "type": "Eines"
   }
 ]
