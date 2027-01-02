@@ -50,7 +50,8 @@
     "beta": false,
     "notes": "## Fronteres vives\n\nObre **Món → Món en viu → Guerres** i prem **Reprèn** a 1×. Pots observar els fronts fins i tot en plena campanya electoral.\n\n* Els països formen aliances, es traeixen i lluiten pel territori amb blindats i infanteria 3D.\n* **Combois** mostra les rutes dels camions i les reserves. Els subministraments i les baixes influeixen en els combats següents.\n* S’ha eliminat el límit de 120 territoris conquerits per altres països.\n\n[Guia amb captures](https://github.com/alsolanes/sobirania-releases/blob/main/docs/2.3.0/GUIA.md)\n\n**Windows x64** · Descomprimeix Sobirania-Windows.zip i obre Sobirania.exe.\n\n**Android** · Instal·la Sobirania.apk sobre la versió anterior, sense desinstal·lar-la.\n\nLes guerres i els pactes formen part d’una simulació fictícia.\n",
     "desc": "Sobirania · Joc d’estratègia política en català per a Windows i Android. Descàrregues i documentació.",
-    "type": "Jocs"
+    "type": "Jocs",
+    "replaces": []
   },
   {
     "pkg": "cat.sundayleague.hero.seasonqa",
@@ -180,18 +181,18 @@
   },
   {
     "pkg": "xyz.solanes.gregal.vents",
-    "code": 425,
-    "v": "2.1.119-vents",
+    "code": 426,
+    "v": "2.1.120-vents",
     "cert": "1d8afee44182e2190c99405052374aca9666b0170b29cad57f56a229e8fa6c6b",
     "name": "Gregal",
     "distribution": true,
     "repo": "gregal",
-    "url": "https://github.com/alsolanes/gregal/releases/download/v2.1.119/Gregal-Vents-2.1.119.apk",
-    "hash": "9987b187b5cefe432a50dc2ccb826f2f740f0e90cb607204cbd9061d890d59a1",
-    "size": 72325150,
-    "date": "2027-01-01T19:52:14Z",
+    "url": "https://github.com/alsolanes/gregal/releases/download/v2.1.120/Gregal-Vents-2.1.120.apk",
+    "hash": "e25718e3fd19e67460117fa1547f03a980b7da9dcf78b3c5437fb566f3fcd42c",
+    "size": 72334442,
+    "date": "2027-01-01T21:51:25Z",
     "beta": false,
-    "notes": "## Torns de Codi més àgils i represa des del resum\n\n- A Codi, Gregal prioritza el client des d’on demanes un canvi si no indiques la plataforma i evita repetir lectures que ja té al context.\n- Si un torn queda a mitges, Android mostra el motiu, els passos i les crides d’eina. Pots continuar des del resum sense començar de zero.\n- El servidor registra els torns interromputs per repeticions com a parcials i aprofita les imatges generades per les proves d’Android.\n\n## Downloads\n\n- **Gregal-Setup-2.1.119-x64.exe**: Windows installer with automatic updates.\n- **Gregal-Portable-2.1.119-x64.exe**: portable Windows app (no automatic updates).\n- **gregal-vents-version.json**: update manifest for the Gregal Vents Android app (its APKs are attached to the release that introduced them).\n- **SHA256SUMS.txt**: checksums of the Windows packages. Installer updates use the included latest.yml and blockmap.\n\nWindows packages are unsigned: if SmartScreen stops the installer, choose More info → Run anyway.\n",
+    "notes": "## Xat més compacte i millores de Codi per a projectes diversos\n\n- A Android, els controls del xat comparteixen una sola fila. Toca la icona del mode o dels permisos per obrir el selector.\n- A Codi, la petició i les dependències del projecte determinen l’abast del canvi. Si tornes a intentar una tasca al mateix xat, Gregal recupera l’objectiu i comprova què queda pendent.\n- El motor escurça les cerques llargues, conserva els diagnòstics durant la reducció anticipada del context i demana comandes més curtes si el model esgota un límit de sortida alt.\n\n## Descàrregues\n\n- **Android** · Si ja tens Gregal, actualitza des de l’app perquè triï el paquet adequat. Per a una instal·lació nova, descarrega [Gregal-2.1.120.apk](https://github.com/alsolanes/gregal/releases/download/v2.1.120/Gregal-2.1.120.apk). L’app pot descarregar el motor local quan el necessitis.\n- **Windows** · Gregal-Setup-2.1.120-x64.exe inclou actualitzacions automàtiques. La versió portable s’actualitza manualment. Els paquets de Windows no tenen signatura digital.\n- **Terminal i servidor** · Tria el binari del teu sistema i arquitectura. SHA256SUMS.txt conté les sumes de verificació de tots els fitxers.\n\n## Downloads\n\n- **Android** · Use the in-app updater for existing installations. For new installations, choose Gregal-2.1.120.apk. The local engine is available on demand.\n- **Windows** · The installer supports automatic updates. The portable app requires manual updates. Windows packages are unsigned.\n- **CLI and server** · Choose the binary for your OS and CPU. SHA256SUMS.txt covers all release assets.\n",
     "desc": "Repository for the Gregal coding agent.",
     "type": "Eines"
   }
