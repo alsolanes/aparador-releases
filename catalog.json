@@ -194,6 +194,7 @@
     "beta": false,
     "notes": "## Xat més compacte i millores de Codi per a projectes diversos\n\n- A Android, els controls del xat comparteixen una sola fila. Toca la icona del mode o dels permisos per obrir el selector.\n- A Codi, la petició i les dependències del projecte determinen l’abast del canvi. Si tornes a intentar una tasca al mateix xat, Gregal recupera l’objectiu i comprova què queda pendent.\n- El motor escurça les cerques llargues, conserva els diagnòstics durant la reducció anticipada del context i demana comandes més curtes si el model esgota un límit de sortida alt.\n\n## Descàrregues\n\n- **Android** · Si ja tens Gregal, actualitza des de l’app perquè triï el paquet adequat. Per a una instal·lació nova, descarrega [Gregal-2.1.120.apk](https://github.com/alsolanes/gregal/releases/download/v2.1.120/Gregal-2.1.120.apk). L’app pot descarregar el motor local quan el necessitis.\n- **Windows** · Gregal-Setup-2.1.120-x64.exe inclou actualitzacions automàtiques. La versió portable s’actualitza manualment. Els paquets de Windows no tenen signatura digital.\n- **Terminal i servidor** · Tria el binari del teu sistema i arquitectura. SHA256SUMS.txt conté les sumes de verificació de tots els fitxers.\n\n## Downloads\n\n- **Android** · Use the in-app updater for existing installations. For new installations, choose Gregal-2.1.120.apk. The local engine is available on demand.\n- **Windows** · The installer supports automatic updates. The portable app requires manual updates. Windows packages are unsigned.\n- **CLI and server** · Choose the binary for your OS and CPU. SHA256SUMS.txt covers all release assets.\n",
     "desc": "Repository for the Gregal coding agent.",
-    "type": "Eines"
+    "type": "Eines",
+    "replaces": []
   }
 ]
